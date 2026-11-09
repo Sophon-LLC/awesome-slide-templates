@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- "How to Solve Probability Problems" from Cue Slides: https://slides.heycue.io/templates/education-how-solve-probability-problems-outline-clean | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compound Events: AND vs OR</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-50">
+    <section class="w-[1280px] h-[720px] bg-white overflow-hidden relative flex flex-col p-16 text-slate-800">
+        
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-slate-900">Compound Events</h2>
+            <p class="text-slate-500 mt-2">When dealing with multiple events, know your keywords.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-12 h-full pb-8">
+            
+            <!-- OR Rule Card -->
+            <div class="bg-white border-2 border-slate-100 rounded-3xl p-8 shadow-xl flex flex-col relative overflow-hidden group hover:border-orange-200 transition-all">
+                <div class="absolute top-0 left-0 w-full h-2 bg-orange-400"></div>
+                
+                <div class="flex items-center justify-between mb-8">
+                    <h3 class="text-2xl font-bold text-slate-800">The "OR" Rule</h3>
+                    <span class="px-3 py-1 bg-orange-100 text-orange-600 rounded-lg text-sm font-bold uppercase">Addition</span>
+                </div>
+
+                <div class="flex-grow flex flex-col justify-center items-center text-center space-y-6">
+                    <div class="bg-orange-50 p-6 rounded-full">
+                        <i data-lucide="plus" class="w-12 h-12 text-orange-500"></i>
+                    </div>
+                    <p class="text-slate-600 text-lg">
+                        When you need outcome A <strong>OR</strong> outcome B to happen.
+                    </p>
+                    <div class="bg-slate-50 px-6 py-3 rounded-xl border border-slate-200">
+                        <code class="text-xl font-mono font-bold text-slate-800">P(A) + P(B)</code>
+                    </div>
+                    <p class="text-xs text-slate-400 italic">*Assuming Mutually Exclusive</p>
+                </div>
+            </div>
+
+            <!-- AND Rule Card -->
+            <div class="bg-white border-2 border-slate-100 rounded-3xl p-8 shadow-xl flex flex-col relative overflow-hidden group hover:border-brand-200 transition-all">
+                <div class="absolute top-0 left-0 w-full h-2 bg-brand-500"></div>
+                
+                <div class="flex items-center justify-between mb-8">
+                    <h3 class="text-2xl font-bold text-slate-800">The "AND" Rule</h3>
+                    <span class="px-3 py-1 bg-brand-100 text-brand-600 rounded-lg text-sm font-bold uppercase">Multiplication</span>
+                </div>
+
+                <div class="flex-grow flex flex-col justify-center items-center text-center space-y-6">
+                    <div class="bg-brand-50 p-6 rounded-full">
+                        <i data-lucide="x" class="w-12 h-12 text-brand-500"></i>
+                    </div>
+                    <p class="text-slate-600 text-lg">
+                        When you need outcome A <strong>AND</strong> outcome B to happen.
+                    </p>
+                    <div class="bg-slate-50 px-6 py-3 rounded-xl border border-slate-200">
+                        <code class="text-xl font-mono font-bold text-slate-800">P(A) × P(B)</code>
+                    </div>
+                    <p class="text-xs text-slate-400 italic">*Assuming Independent Events</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

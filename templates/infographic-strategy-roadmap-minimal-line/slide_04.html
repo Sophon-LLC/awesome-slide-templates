@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<!-- "Strategy Roadmap" from Cue Slides: https://slides.heycue.io/templates/infographic-strategy-roadmap-minimal-line | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Projections & KPIs</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#050505',
+                            dark: '#0A0A0A',
+                            gray: '#171717',
+                            line: '#262626',
+                            text: '#A3A3A3',
+                            accent: '#3b82f6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-black">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col bg-brand-black text-white p-16">
+        
+        <header class="mb-8">
+            <h2 class="text-3xl font-light text-white mb-2">Performance <span class="font-bold">Projections</span></h2>
+            <p class="text-brand-text text-sm">Quantifying the impact of the 2025 strategic roadmap.</p>
+        </header>
+
+        <main class="flex-grow grid grid-cols-12 gap-8">
+            
+            <!-- Left: Main Chart (Revenue) -->
+            <div class="col-span-8 flex flex-col">
+                <div class="bg-brand-gray/20 border border-brand-line p-6 rounded h-full relative">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Projected Revenue Growth</h3>
+                        <div class="flex items-center space-x-4 text-xs text-neutral-400">
+                            <span class="flex items-center"><div class="w-2 h-2 rounded-full bg-blue-500 mr-2"></div>Target</span>
+                            <span class="flex items-center"><div class="w-2 h-2 rounded-full bg-neutral-600 mr-2"></div>Baseline</span>
+                        </div>
+                    </div>
+                    <div id="revenueChart" class="w-full h-[350px]"></div>
+                </div>
+            </div>
+
+            <!-- Right: Secondary Metrics -->
+            <div class="col-span-4 flex flex-col space-y-6">
+                
+                <!-- Metric Card 1 -->
+                <div class="bg-brand-gray/20 border border-brand-line p-6 rounded flex-1 flex flex-col justify-center">
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-2">Market Share Goal</h3>
+                    <div class="flex items-end items-baseline">
+                        <span class="text-5xl font-light text-white">35%</span>
+                        <span class="text-sm text-emerald-500 ml-2 font-medium">↑ 12% YoY</span>
+                    </div>
+                    <div class="w-full bg-neutral-800 h-1 mt-4 rounded-full overflow-hidden">
+                        <div class="bg-white h-full" style="width: 35%"></div>
+                    </div>
+                </div>
+
+                <!-- Metric Card 2 (Donut Chart) -->
+                <div class="bg-brand-gray/20 border border-brand-line p-6 rounded flex-[1.5] relative">
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-2 absolute top-6 left-6">User Acquisition Mix</h3>
+                    <div id="userMixChart" class="w-full h-full flex items-center justify-center mt-4"></div>
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer class="flex justify-between items-end border-t border-brand-line pt-6 mt-8">
+            <div class="text-xs text-neutral-600 uppercase tracking-widest">Data Analysis</div>
+            <div class="text-xs text-neutral-600 font-mono">04 / 04</div>
+        </footer>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+
+            setTimeout(function() {
+                // --- Chart 1: Revenue Growth (Area Chart) ---
+                const revenueEl = document.getElementById("revenueChart");
+                if (revenueEl && typeof ApexCharts !== 'undefined') {
+                    const revenueSeries = [
+                        { name: "Target", data: [45, 62, 85, 110] }, // Q1-Q4
+                        { name: "Baseline", data: [40, 48, 55, 65] }  // Q1-Q4
+                    ];
+                    
+                    if (revenueSeries.length > 0) {
+                        const optionsRev = {
+                            series: revenueSeries,
+                            chart: {
+                                type: 'area',
+                                height: '100%',
+                                toolbar: { show: false },
+                                background: 'transparent'
+                            },
+                            stroke: { curve: 'smooth', width: 2 },
+                            colors: ['#3b82f6', '#525252'],
+                            fill: {
+                                type: 'gradient',
+                                gradient: {
+                                    shadeIntensity: 1,
+                                    opacityFrom: 0.3,
+                                    opacityTo: 0.05,
+                                    stops: [0, 90, 100]
+                                }
+                            },
+                            dataLabels: { enabled: false },
+                            grid: {
+                                borderColor: '#262626',
+                                strokeDashArray: 4,
+                            },
+                            xaxis: {
+                                categories: ['Q1 2025', 'Q2 2025', 'Q3 2025', 'Q4 2025'],
+                                axisBorder: { show: false },
+                                axisTicks: { show: false },
+                                labels: { style: { colors: '#737373', fontFamily: 'Manrope' } }
+                            },
+                            yaxis: {
+                                labels: { 
+                                    style: { colors: '#737373', fontFamily: 'Manrope' },
+                                    formatter: (value) => { return "$" + value + "M" }
+                                }
+                            },
+                            legend: { show: false },
+                            tooltip: { theme: 'dark' }
+                        };
+                        new ApexCharts(revenueEl, optionsRev).render();
+                    }
+                }
+
+                // --- Chart 2: User Mix (Donut) ---
+                const mixEl = document.getElementById("userMixChart");
+                if (mixEl && typeof ApexCharts !== 'undefined') {
+                    const mixSeries = [45, 30, 25]; // Organic, Paid, Referral
+                    const mixLabels = ["Organic Search", "Paid Media", "Referral"];
+
+                    if (mixSeries.length > 0) {
+                        const optionsMix = {
+                            series: mixSeries,
+                            labels: mixLabels,
+                            chart: {
+                                type: 'donut',
+                                height: 220,
+                                background: 'transparent'
+                            },
+                            colors: ['#ffffff', '#3b82f6', '#525252'], // White, Blue, Dark Gray
+                            plotOptions: {
+                                pie: {
+                                    donut: {
+                                        size: '75%',
+                                        labels: {
+                                            show: true,
+                                            name: { show: true, color: '#737373' },
+                                            value: { show: true, color: '#ffffff', fontSize: '20px', fontWeight: 600 },
+                                            total: { 
+                                                show: true, 
+                                                color: '#A3A3A3', 
+                                                label: 'Total',
+                                                formatter: () => '100%'
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            dataLabels: { enabled: false },
+                            legend: { 
+                                show: true, 
+                                position: 'bottom',
+                                labels: { colors: '#A3A3A3', useSeriesColors: false },
+                                markers: { radius: 0 }
+                            },
+                            tooltip: { theme: 'dark' },
+                            stroke: { show: false } // No white borders between slices for cleaner look
+                        };
+                        new ApexCharts(mixEl, optionsMix).render();
+                    }
+                }
+            }, 200);
+        });
+    </script>
+</body>
+</html>

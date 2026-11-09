@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "license": "CC-BY-4.0",
+  "attribution": "Cue Slides (https://slides.heycue.io)",
+  "templates": [
+    {
+      "id": "infographic-architecture-diagram-bright-color",
+      "title": "Architecture Diagram",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Map your system with this bright-color architecture diagram template. Four 16:9 slides for components, flows, and layers—fully editable and AI-ready.",
+      "tags": [
+        "infographic",
+        "architecture diagram",
+        "diagram",
+        "technology",
+        "system design"
+      ],
+      "slide_titles": [
+        "Next-Gen Architecture - Title Slide",
+        "High Level Flow",
+        "Microservice Topology",
+        "Performance Metrics"
+      ],
+      "path": "templates/infographic-architecture-diagram-bright-color/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-architecture-diagram-bright-color/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-architecture-diagram-bright-color"
+    },
+    {
+      "id": "education-compare-systems-notebook-grid",
+      "title": "Compare Systems",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Compare systems with this notebook-grid classroom template. Five tidy 16:9 slides line up structures side by side—fully editable and AI-ready. Start free today.",
+      "tags": [
+        "comparison",
+        "systems",
+        "analysis",
+        "education",
+        "learning"
+      ],
+      "slide_titles": [
+        "Systems Comparison: Monolith vs. Microservices",
+        "Core Concepts: The Architecture Breakdown",
+        "Complexity vs. Scale Chart",
+        "Comparison Checklist Table",
+        "Summary & Key Takeaways"
+      ],
+      "path": "templates/education-compare-systems-notebook-grid/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/education-compare-systems-notebook-grid/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-compare-systems-notebook-grid"
+    },
+    {
+      "id": "infographic-analytics-chart-tech-style",
+      "title": "Analytics Chart",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Visualize analytics with this tech-style chart template. Five 16:9 slides to plot metrics, trends, and KPIs with a modern look—fully editable and AI-ready.",
+      "tags": [
+        "infographic",
+        "analytics",
+        "chart",
+        "data visualization",
+        "data"
+      ],
+      "slide_titles": [
+        "Analytics Report Cover",
+        "Key Metrics Dashboard",
+        "Revenue Trends Chart",
+        "Demographics Analysis",
+        "Integration & Setup"
+      ],
+      "path": "templates/infographic-analytics-chart-tech-style/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/infographic-analytics-chart-tech-style/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-analytics-chart-tech-style"
+    },
+    {
+      "id": "infographic-feature-comparison-flat-color",
+      "title": "Feature Comparison",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Compare features side by side with this flat-color 16:9 infographic. Four clear widescreen slides for product decks—fully editable and AI-ready.",
+      "tags": [
+        "infographic",
+        "feature comparison",
+        "comparison",
+        "product",
+        "analysis"
+      ],
+      "slide_titles": [
+        "Feature Comparison - Cover",
+        "Feature Breakdown",
+        "Performance Metrics",
+        "Final Verdict"
+      ],
+      "path": "templates/infographic-feature-comparison-flat-color/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-feature-comparison-flat-color/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-feature-comparison-flat-color"
+    },
+    {
+      "id": "infographic-project-roadmap-paper-style",
+      "title": "Project Roadmap",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Chart your project roadmap with this paper-style 16:9 infographic template. Map milestones across 5 editable slides—fully AI-ready and free to use. Start planning now.",
+      "tags": [
+        "infographic",
+        "project roadmap",
+        "roadmap",
+        "project management",
+        "planning"
+      ],
+      "slide_titles": [
+        "Project Alpha Roadmap - Strategic Overview",
+        "Quarterly Phases - 2024 Overview",
+        "Development Timeline - Gantt View",
+        "Budget & Resource Allocation",
+        "Risk Assessment & Mitigation"
+      ],
+      "path": "templates/infographic-project-roadmap-paper-style/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/infographic-project-roadmap-paper-style/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-project-roadmap-paper-style"
+    },
+    {
+      "id": "infographic-strategy-roadmap-minimal-line",
+      "title": "Strategy Roadmap",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Plan your strategy across 4 minimal-line 16:9 slides. Map phases and goals in a clean, uncluttered roadmap infographic—fully editable, free, and AI-ready.",
+      "tags": [
+        "infographic",
+        "strategy roadmap",
+        "roadmap",
+        "strategy",
+        "planning"
+      ],
+      "slide_titles": [
+        "Strategic Roadmap 2025 - Vision & Execution",
+        "Execution Timeline 2025",
+        "Strategic Pillars",
+        "Financial Projections & KPIs"
+      ],
+      "path": "templates/infographic-strategy-roadmap-minimal-line/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-strategy-roadmap-minimal-line/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-strategy-roadmap-minimal-line"
+    },
+    {
+      "id": "infographic-decision-matrix-flat-color",
+      "title": "Decision Matrix",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Weigh options fast with this flat-color decision matrix infographic. Four bold 16:9 slides score criteria clearly—fully editable and AI-ready. Start free today.",
+      "tags": [
+        "infographic",
+        "decision matrix",
+        "matrix",
+        "comparison",
+        "analysis"
+      ],
+      "slide_titles": [
+        "Strategic Decision Matrix",
+        "The Impact/Effort Matrix",
+        "Priority Breakdown",
+        "Resource Allocation Distribution"
+      ],
+      "path": "templates/infographic-decision-matrix-flat-color/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-decision-matrix-flat-color/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-decision-matrix-flat-color"
+    },
+    {
+      "id": "infographic-product-flow-flat-color",
+      "title": "Product Flow",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Diagram your product flow with this flat-color 16:9 infographic template. Walk through each step across 4 editable slides—AI-ready and free to use. Start building now.",
+      "tags": [
+        "infographic",
+        "product flow",
+        "flowchart",
+        "product",
+        "process"
+      ],
+      "slide_titles": [
+        "Product Lifecycle Flow - Introduction",
+        "Macro Process Flow",
+        "The Agile Loop",
+        "Impact Analysis & Data Flow"
+      ],
+      "path": "templates/infographic-product-flow-flat-color/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-product-flow-flat-color/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-product-flow-flat-color"
+    },
+    {
+      "id": "infographic-product-flow-sketch-style",
+      "title": "Product Flow",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Outline your product flow with this hand-sketch 16:9 infographic template. Four editable slides for each step in your process—AI-ready and free. Start designing now.",
+      "tags": [
+        "infographic",
+        "product flow",
+        "flowchart",
+        "product",
+        "process"
+      ],
+      "slide_titles": [
+        "Product Flow Blueprint",
+        "The Linear Journey",
+        "Feedback Loop System",
+        "Growth Metrics"
+      ],
+      "path": "templates/infographic-product-flow-sketch-style/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-product-flow-sketch-style/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-product-flow-sketch-style"
+    },
+    {
+      "id": "infographic-market-map-pastel-soft",
+      "title": "Market Map",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Map a market with this pastel-soft widescreen infographic across 5 slides. Lay out segments and players clearly—fully editable and AI-ready.",
+      "tags": [
+        "infographic",
+        "market map",
+        "map",
+        "market",
+        "business"
+      ],
+      "slide_titles": [
+        "Global Market Ecosystem Map",
+        "Market Segmentation Landscape",
+        "Market Positioning Matrix",
+        "Market Share Distribution",
+        "Growth Process Roadmap"
+      ],
+      "path": "templates/infographic-market-map-pastel-soft/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/infographic-market-map-pastel-soft/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-market-map-pastel-soft"
+    },
+    {
+      "id": "infographic-option-comparison-pastel-soft",
+      "title": "Option Comparison",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Contrast options in a soft pastel 16:9 infographic. Weigh choices across 4 editable, AI-ready presentation slides. Fully customizable—start free today.",
+      "tags": [
+        "infographic",
+        "option comparison",
+        "comparison",
+        "analysis",
+        "decision"
+      ],
+      "slide_titles": [
+        "Strategic Options Overview",
+        "Visual Comparison",
+        "ROI Projection Data",
+        "Features Comparison Matrix"
+      ],
+      "path": "templates/infographic-option-comparison-pastel-soft/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-option-comparison-pastel-soft/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-option-comparison-pastel-soft"
+    },
+    {
+      "id": "infographic-report-chart-paper-style",
+      "title": "Report Chart",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Display report figures with this paper-style 16:9 chart infographic. Present data and insights across 4 textured slides—fully editable and AI-ready. Start free today.",
+      "tags": [
+        "infographic",
+        "report chart",
+        "chart",
+        "report",
+        "data visualization"
+      ],
+      "slide_titles": [
+        "Executive Summary - Annual Report",
+        "Regional Market Distribution",
+        "Revenue Trajectory",
+        "Customer Satisfaction Analysis"
+      ],
+      "path": "templates/infographic-report-chart-paper-style/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-report-chart-paper-style/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-report-chart-paper-style"
+    },
+    {
+      "id": "infographic-skill-matrix-pastel-soft",
+      "title": "Skill Matrix",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Map skills and proficiency across 4 pastel-soft 16:9 slides. Build a clean competency matrix that reads at a glance—fully editable, free, and AI-ready to use.",
+      "tags": [
+        "infographic",
+        "skill matrix",
+        "matrix",
+        "skills",
+        "hr"
+      ],
+      "slide_titles": [
+        "Skill Matrix Overview",
+        "Competency Grid",
+        "Individual Skill Profile",
+        "Strategic Gap Analysis"
+      ],
+      "path": "templates/infographic-skill-matrix-pastel-soft/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-skill-matrix-pastel-soft/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-skill-matrix-pastel-soft"
+    },
+    {
+      "id": "infographic-country-map-retro-color",
+      "title": "Country Map",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Map locations in style with this retro-color country map infographic. Four vintage 16:9 slides chart regions and figures—fully editable and AI-ready.",
+      "tags": [
+        "infographic",
+        "country map",
+        "map",
+        "geography",
+        "data visualization"
+      ],
+      "slide_titles": [
+        "Global Market Expansion Strategy",
+        "Regional Performance Map",
+        "Demographic Breakdown",
+        "Regional Comparison"
+      ],
+      "path": "templates/infographic-country-map-retro-color/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-country-map-retro-color/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-country-map-retro-color"
+    },
+    {
+      "id": "infographic-design-diagram-paper-style",
+      "title": "Design Diagram",
+      "category": "infographic",
+      "aspect_ratio": "16:9",
+      "slides": 4,
+      "description": "Visualize your design with this paper-style design diagram infographic. Four textured 16:9 slides map structure clearly—fully editable and AI-ready. Start free today.",
+      "tags": [
+        "infographic",
+        "design diagram",
+        "diagram",
+        "design",
+        "data visualization"
+      ],
+      "slide_titles": [
+        "The Design Process Framework",
+        "Design Thinking Process Flow",
+        "Intersection of Disciplines",
+        "Design System Metrics"
+      ],
+      "path": "templates/infographic-design-diagram-paper-style/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html"
+      ],
+      "preview": "templates/infographic-design-diagram-paper-style/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/infographic-design-diagram-paper-style"
+    },
+    {
+      "id": "education-how-solve-probability-problems-outline-clean",
+      "title": "How to Solve Probability Problems",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 6,
+      "description": "Teach probability step by step with this clean outline 16:9 template. Six structured slides on odds, events, and rules—fully editable and AI-ready.",
+      "tags": [
+        "how to",
+        "probability",
+        "math",
+        "statistics",
+        "education"
+      ],
+      "slide_titles": [
+        "How to Solve Probability Problems",
+        "The Core Formula",
+        "3-Step Strategy",
+        "Visual Example: Rolling Dice",
+        "Compound Events: AND vs OR",
+        "Summary & Recap"
+      ],
+      "path": "templates/education-how-solve-probability-problems-outline-clean/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html",
+        "slide_06.html"
+      ],
+      "preview": "templates/education-how-solve-probability-problems-outline-clean/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-how-solve-probability-problems-outline-clean"
+    },
+    {
+      "id": "education-english-writing-course-notebook-marker",
+      "title": "English Writing Course",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 6,
+      "description": "Teach English writing with 6 playful notebook-marker slides. Cover essays, grammar, and editing in 16:9—fully editable and AI-ready. Start free today.",
+      "tags": [
+        "course",
+        "english",
+        "writing",
+        "language arts",
+        "education"
+      ],
+      "slide_titles": [
+        "English Writing Course - Title",
+        "Learning Objectives",
+        "The Writing Process",
+        "Active vs Passive",
+        "Vocabulary Statistics",
+        "Practice & Summary"
+      ],
+      "path": "templates/education-english-writing-course-notebook-marker/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html",
+        "slide_06.html"
+      ],
+      "preview": "templates/education-english-writing-course-notebook-marker/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-english-writing-course-notebook-marker"
+    },
+    {
+      "id": "education-biology-experiment-notebook-grid",
+      "title": "Biology Experiment",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Document a biology lab with this notebook-grid 16:9 experiment template. Map steps, data, and results across 5 editable, AI-ready slides. Start free today.",
+      "tags": [
+        "experiment",
+        "biology",
+        "science",
+        "education",
+        "lab"
+      ],
+      "slide_titles": [
+        "Biology Lab: Osmosis Investigation",
+        "Hypothesis & Materials",
+        "Experimental Procedure",
+        "Data & Results",
+        "Conclusion & Summary"
+      ],
+      "path": "templates/education-biology-experiment-notebook-grid/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/education-biology-experiment-notebook-grid/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-biology-experiment-notebook-grid"
+    },
+    {
+      "id": "education-practice-guide-notebook-marker",
+      "title": "Practice Guide",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 5,
+      "description": "Create a study practice guide with this marker-style notebook 16:9 template. Lay out review steps on 5 editable, AI-ready slides. Free to start now.",
+      "tags": [
+        "practice guide",
+        "guide",
+        "practice",
+        "study",
+        "education"
+      ],
+      "slide_titles": [
+        "Practice Guide: Study Smarter",
+        "The Forgetting Curve Concept",
+        "Active Recall Techniques",
+        "Weekly Schedule Planner",
+        "Conclusion and Summary"
+      ],
+      "path": "templates/education-practice-guide-notebook-marker/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html"
+      ],
+      "preview": "templates/education-practice-guide-notebook-marker/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-practice-guide-notebook-marker"
+    },
+    {
+      "id": "education-practice-guide-notebook-sketch",
+      "title": "Practice Guide",
+      "category": "education",
+      "aspect_ratio": "16:9",
+      "slides": 6,
+      "description": "Make a study practice guide with this hand-drawn notebook-sketch 16:9 template. Plan your review across 6 editable, AI-ready slides. Start free today.",
+      "tags": [
+        "practice guide",
+        "guide",
+        "practice",
+        "study",
+        "education"
+      ],
+      "slide_titles": [
+        "Ultimate Study Practice Guide",
+        "The Study Roadmap",
+        "Retention Data Analysis",
+        "The Feynman Technique Process",
+        "The Study Algorithm Code Snippet",
+        "Action Checklist Summary"
+      ],
+      "path": "templates/education-practice-guide-notebook-sketch/",
+      "files": [
+        "slide_01.html",
+        "slide_02.html",
+        "slide_03.html",
+        "slide_04.html",
+        "slide_05.html",
+        "slide_06.html"
+      ],
+      "preview": "templates/education-practice-guide-notebook-sketch/preview.webp",
+      "source_url": "https://slides.heycue.io/templates/education-practice-guide-notebook-sketch"
+    }
+  ]
+}

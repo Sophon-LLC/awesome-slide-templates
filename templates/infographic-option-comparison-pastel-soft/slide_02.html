@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- "Option Comparison" from Cue Slides: https://slides.heycue.io/templates/infographic-option-comparison-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Comparison</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-12 bg-slate-50 text-slate-800">
+        
+        <div class="mb-8 flex justify-between items-end">
+            <div>
+                <h2 class="text-4xl font-bold text-slate-800">Core Approach Breakdown</h2>
+                <p class="text-lg text-slate-500 mt-2">Divergent strategies for the upcoming fiscal year.</p>
+            </div>
+            <div class="flex gap-2">
+                <span class="w-3 h-3 rounded-full bg-blue-400"></span>
+                <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+            </div>
+        </div>
+
+        <div class="flex-1 grid grid-cols-2 gap-8 h-full">
+            
+            <div class="relative group h-full">
+                <div class="absolute inset-0 bg-blue-100 rounded-[2rem] transform rotate-1 transition-transform group-hover:rotate-2"></div>
+                <div class="relative h-full bg-white border border-blue-100 rounded-[2rem] p-8 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-blue-500">
+                            <i data-lucide="zap" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-800 mb-2">Aggressive Growth</h3>
+                        <p class="text-slate-500 mb-8 leading-relaxed">Prioritizing rapid user acquisition and market share dominance over short-term profitability.</p>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-blue-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">Viral Marketing Campaigns</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-blue-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">Subsidized User Onboarding</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-blue-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">New Region Expansion</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-100 mt-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-bold text-slate-400 uppercase tracking-wider">Est. Cost</span>
+                            <span class="text-2xl font-bold text-blue-600">$2.4M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative group h-full">
+                <div class="absolute inset-0 bg-rose-100 rounded-[2rem] transform -rotate-1 transition-transform group-hover:-rotate-2"></div>
+                <div class="relative h-full bg-white border border-rose-100 rounded-[2rem] p-8 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-rose-50 rounded-2xl flex items-center justify-center mb-6 text-rose-500">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-800 mb-2">Sustainable Stability</h3>
+                        <p class="text-slate-500 mb-8 leading-relaxed">Focusing on optimizing current operations, increasing LTV, and reducing churn.</p>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-rose-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">Product Infrastructure Overhaul</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-rose-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">Customer Success Initiatives</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-rose-500 flex-shrink-0"></i>
+                                <span class="text-lg text-slate-700 font-medium">Operational Efficiency</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-100 mt-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-bold text-slate-400 uppercase tracking-wider">Est. Cost</span>
+                            <span class="text-2xl font-bold text-rose-600">$1.1M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

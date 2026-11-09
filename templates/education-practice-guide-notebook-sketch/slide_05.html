@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- "Practice Guide" from Cue Slides: https://slides.heycue.io/templates/education-practice-guide-notebook-sketch | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Study Algorithm Code Snippet</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Patrick+Hand&family=Permanent+Marker&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'body': ['"Inter"', 'sans-serif'],
+                        'code': ['"Fira Code"', 'monospace'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'pencil': '#374151',
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #e5e7eb 1px, transparent 1px), linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper relative overflow-hidden flex flex-col items-center justify-center p-12">
+        <!-- Grid Background -->
+        <div class="absolute inset-0 bg-grid-pattern bg-[length:20px_20px] opacity-50"></div>
+
+        <h2 class="relative z-10 font-marker text-4xl text-pencil mb-8 text-center bg-white px-6 py-2 border-2 border-dashed border-gray-400 rotate-1 shadow-sm">
+            The Success Algorithm
+        </h2>
+
+        <!-- Code Snippet Container -->
+        <div class="relative z-10 w-full max-w-4xl bg-[#282c34] rounded-lg shadow-2xl transform -rotate-1 border-4 border-gray-800">
+            <!-- Mock Window Controls -->
+            <div class="flex items-center gap-2 px-4 py-3 bg-[#21252b] border-b border-gray-700 rounded-t-lg">
+                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                <span class="ml-4 text-xs text-gray-400 font-mono">study_routine.js</span>
+            </div>
+
+            <!-- Code Block -->
+            <div class="p-6 overflow-hidden">
+                <pre><code class="language-javascript hljs text-lg leading-relaxed font-code rounded-md">
+const studySession = async (topic) => {
+    let understanding = 0;
+    const goal = 100;
+
+    console.log(`Starting deep work on: ${topic}`);
+
+    while (understanding < goal) {
+        // 1. Focus Phase (25 mins)
+        await focus(25); 
+        
+        // 2. Review & Recall
+        const gaps = identifyKnowledgeGaps(topic);
+        
+        if (gaps.length > 0) {
+            understanding += 10;
+            // Iterate until concept is clear
+            reviewSourceMaterial(gaps);
+        } else {
+            understanding += 25; // Big jump!
+        }
+
+        // 3. Break Phase (5 mins)
+        takeBreak(5);
+    }
+    
+    return "Mastery Achieved! 🚀";
+};
+                </code></pre>
+            </div>
+        </div>
+
+        <!-- Annotation Sticky Note -->
+        <div class="absolute bottom-16 right-16 w-64 bg-yellow-100 p-4 shadow-md rotate-3 font-hand text-gray-800 border border-yellow-200">
+            <div class="w-8 h-8 bg-red-400/20 rounded-full absolute -top-3 left-1/2 transform -translate-x-1/2 border border-red-400/50"></div> <!-- Pin Hole -->
+            <p class="text-xl font-bold mb-2">Key Logic:</p>
+            <ul class="list-disc pl-5 space-y-1 text-lg">
+                <li>Consistent loops (repetition)</li>
+                <li>Conditional review (active recall)</li>
+                <li>Strategic breaks (rest)</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Initialize Lucide Icons
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+
+            // Initialize Highlight.js
+            if (typeof hljs !== "undefined") {
+                hljs.highlightAll();
+            } else {
+                console.error("Highlight.js library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

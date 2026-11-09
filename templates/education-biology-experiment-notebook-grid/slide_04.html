@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- "Biology Experiment" from Cue Slides: https://slides.heycue.io/templates/education-biology-experiment-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data & Results</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'notebook-paper': '#fdfbf7',
+                        'ink-blue': '#1e3a8a',
+                        'marker-pink': '#fbcfe8',
+                    },
+                    fontFamily: {
+                        'hand': ['"Architects Daughter"', 'cursive'],
+                        'sans': ['"Nunito"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-10 bg-notebook-paper" style="background-size: 40px 40px; background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px);">
+        
+        <div class="flex items-end justify-between mb-8">
+            <h2 class="font-hand text-5xl text-gray-800">
+                Data Analysis
+                <span class="block h-3 bg-marker-pink w-full -mt-4 opacity-50 rounded"></span>
+            </h2>
+            <div class="bg-white px-4 py-2 border border-gray-300 rounded shadow-sm rotate-1">
+                <span class="font-hand text-gray-500">Table 1.1: Mass Variation</span>
+            </div>
+        </div>
+
+        <div class="flex gap-10 h-full">
+            
+            <!-- Table Container -->
+            <div class="w-1/3 flex flex-col gap-4">
+                <div class="bg-white p-2 rounded-xl shadow-md border-2 border-gray-200 transform -rotate-1">
+                    <div class="bg-gray-50 p-4 rounded-lg overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b-2 border-gray-300">
+                                    <th class="p-3 font-hand text-xl text-gray-600">Conc. (M)</th>
+                                    <th class="p-3 font-hand text-xl text-gray-600 text-right">Change %</th>
+                                </tr>
+                            </thead>
+                            <tbody class="font-sans text-lg font-semibold text-gray-700">
+                                <tr class="border-b border-dashed border-gray-200 hover:bg-yellow-50">
+                                    <td class="p-3">0.0 (Distilled)</td>
+                                    <td class="p-3 text-right text-green-600">+15.2%</td>
+                                </tr>
+                                <tr class="border-b border-dashed border-gray-200 hover:bg-yellow-50">
+                                    <td class="p-3">0.2 M</td>
+                                    <td class="p-3 text-right text-green-600">+8.4%</td>
+                                </tr>
+                                <tr class="border-b border-dashed border-gray-200 hover:bg-yellow-50">
+                                    <td class="p-3">0.4 M</td>
+                                    <td class="p-3 text-right text-red-500">-2.1%</td>
+                                </tr>
+                                <tr class="hover:bg-yellow-50">
+                                    <td class="p-3">0.6 M</td>
+                                    <td class="p-3 text-right text-red-500">-11.5%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-100 p-4 rounded-lg border border-yellow-200 shadow-sm mt-auto transform rotate-1">
+                    <p class="font-hand text-lg text-yellow-800">
+                        <i data-lucide="info" class="inline w-5 h-5 mr-1"></i>
+                        Note: Positive values indicate water intake (turgid), negative values indicate water loss (flaccid).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Chart Container -->
+            <div class="w-2/3 bg-white rounded-xl shadow-lg border-2 border-gray-200 p-6 relative">
+                <!-- Tape -->
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-32 h-8 bg-gray-200/50 transform rotate-1"></div>
+                
+                <h3 class="font-sans text-xl text-gray-500 text-center mb-2">Average % Change in Mass vs. Sucrose Concentration</h3>
+                
+                <div id="massChangeChart" class="w-full h-full pb-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+
+            setTimeout(function () {
+                const chartElement = document.getElementById("massChangeChart");
+                if (typeof ApexCharts === "undefined" || !chartElement) {
+                    console.error("ApexCharts.js or chart element is missing.");
+                    return;
+                }
+
+                // Data extracted from Table 1.1
+                const chartSeries = [
+                    {
+                        name: 'Mass Change (%)',
+                        data: [15.2, 8.4, -2.1, -11.5]
+                    }
+                ];
+                
+                const chartLabels = ["0.0M", "0.2M", "0.4M", "0.6M"];
+
+                if (!chartSeries || chartSeries.length === 0) {
+                    console.error("FATAL ERROR: Chart series data is empty.");
+                    return;
+                }
+
+                const options = {
+                    series: chartSeries,
+                    chart: {
+                        type: 'bar',
+                        height: '380px',
+                        fontFamily: 'Nunito, sans-serif',
+                        toolbar: { show: false }
+                    },
+                    colors: ['#4ade80', '#4ade80', '#f87171', '#f87171'], // Green for positive, Red for negative
+                    plotOptions: {
+                        bar: {
+                            borderRadius: 6,
+                            columnWidth: '50%',
+                            dataLabels: {
+                                position: 'top', 
+                            },
+                            distributed: true // Allows individual colors per bar if mapped, but here we just need pos/neg distinction mostly
+                        }
+                    },
+                    dataLabels: {
+                        enabled: true,
+                        formatter: function (val) {
+                            return val + "%";
+                        },
+                        offsetY: -20,
+                        style: {
+                            fontSize: '16px',
+                            colors: ["#374151"],
+                            fontFamily: 'Architects Daughter, cursive'
+                        }
+                    },
+                    xaxis: {
+                        categories: chartLabels,
+                        position: 'bottom',
+                        axisBorder: { show: false },
+                        axisTicks: { show: false },
+                        labels: {
+                            style: {
+                                fontSize: '16px',
+                                fontFamily: 'Architects Daughter, cursive'
+                            }
+                        },
+                        title: {
+                            text: "Sucrose Concentration (M)",
+                            style: {
+                                fontSize: '14px',
+                                fontWeight: 600
+                            }
+                        }
+                    },
+                    yaxis: {
+                        axisBorder: { show: false },
+                        axisTicks: { show: false },
+                        labels: { show: true, formatter: (val) => val + "%" },
+                        title: {
+                            text: "% Change in Mass",
+                            style: {
+                                fontSize: '14px',
+                                fontWeight: 600
+                            }
+                        }
+                    },
+                    grid: {
+                        borderColor: '#f3f4f6',
+                        strokeDashArray: 4,
+                        yaxis: {
+                            lines: { show: true }
+                        }
+                    },
+                    legend: { show: false }
+                };
+
+                const chart = new ApexCharts(chartElement, options);
+                chart.render();
+            }, 200);
+        });
+    </script>
+</body>
+</html>

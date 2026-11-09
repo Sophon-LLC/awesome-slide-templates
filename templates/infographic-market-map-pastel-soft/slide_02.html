@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!-- "Market Map" from Cue Slides: https://slides.heycue.io/templates/infographic-market-map-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Segmentation Landscape</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            pink: '#FFD1DC',
+                            blue: '#B5EAD7',
+                            purple: '#C7CEEA',
+                            yellow: '#FFDFBA',
+                            bg: '#FAF9F6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative bg-pastel-bg p-12 flex flex-col">
+        <!-- Header -->
+        <div class="flex justify-between items-end mb-10">
+            <div>
+                <h2 class="text-4xl font-bold text-slate-800 mb-2">Sector Segmentation</h2>
+                <p class="text-slate-500 text-lg">Categorization of key market players by industry vertical.</p>
+            </div>
+            <div class="flex items-center gap-2 text-slate-400">
+                <i data-lucide="grid" class="w-5 h-5"></i>
+                <span class="text-sm font-medium tracking-widest uppercase">Category Map</span>
+            </div>
+        </div>
+
+        <!-- Main Grid Layout -->
+        <div class="flex-1 grid grid-cols-3 gap-6">
+            
+            <!-- Card 1: FinTech -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-pastel-blue rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-4">
+                        <i data-lucide="wallet" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">FinTech & Payments</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Digital Banking</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Crypto Assets</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">InsurTech</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2: HealthTech -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-pastel-pink rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center text-pink-600 mb-4">
+                        <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">Health & BioTech</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Telemedicine</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Genomics</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Wearables</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3: Enterprise SaaS -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-pastel-purple rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mb-4">
+                        <i data-lucide="server" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">Enterprise SaaS</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Cloud Infrastructure</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Cybersecurity</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">DevOps Tools</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 4: EdTech -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-pastel-yellow rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center text-yellow-600 mb-4">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">EdTech & Learning</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">LMS Platforms</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Virtual Classrooms</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Upskilling Apps</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+             <!-- Card 5: E-Commerce -->
+             <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-teal-100 rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600 mb-4">
+                        <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">E-Commerce</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-teal-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Marketplaces</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-teal-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">DTC Brands</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-teal-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Logistics Tech</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+             <!-- Card 6: AI -->
+             <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-indigo-100 rounded-bl-full opacity-30 transition-transform group-hover:scale-110"></div>
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-indigo-600 mb-4">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">Artificial Intelligence</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-indigo-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Generative AI</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-indigo-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Machine Learning</span>
+                        </li>
+                        <li class="flex items-center gap-3 bg-slate-50 p-2 rounded-lg">
+                            <div class="w-2 h-2 bg-indigo-400 rounded-full"></div>
+                            <span class="text-slate-600 text-sm font-medium">Data Analytics</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!-- "Project Roadmap" from Cue Slides: https://slides.heycue.io/templates/infographic-project-roadmap-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quarterly Phases - 2024 Overview</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2C2C2C',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        hand: ['Caveat', 'cursive'],
+                    },
+                    boxShadow: {
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative bg-paper text-ink p-12 flex flex-col">
+        
+        <!-- Header -->
+        <header class="flex justify-between items-end mb-12 border-b-2 border-stone-200 pb-4 relative">
+            <div>
+                <h2 class="font-serif text-4xl mb-1">2024 Phased Execution</h2>
+                <p class="font-sans text-stone-500 text-sm">High-level milestones across four quarters</p>
+            </div>
+            <div class="font-hand text-2xl text-blue-600 rotate-2">Key Focus Areas</div>
+        </header>
+
+        <!-- Content Grid -->
+        <div class="grid grid-cols-4 gap-8 h-full items-start">
+            
+            <!-- Q1 Card -->
+            <div class="bg-white h-[480px] p-6 shadow-card transform rotate-[-1deg] relative border-t-8 border-rose-200">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-16 h-4 bg-white/50 backdrop-blur-sm shadow-sm border border-gray-100"></div>
+                <div class="flex justify-between items-center mb-6">
+                    <span class="font-serif text-5xl text-rose-200 opacity-50">01</span>
+                    <h3 class="font-bold text-xl uppercase tracking-wide">Q1: Foundation</h3>
+                </div>
+                <ul class="space-y-4 font-sans text-sm text-stone-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-rose-400 shrink-0"></i>
+                        <span>Core infrastructure setup & database design</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-rose-400 shrink-0"></i>
+                        <span>Team onboarding & resource allocation</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-rose-400 shrink-0"></i>
+                        <span>Market research finalization</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Q2 Card -->
+            <div class="bg-white h-[480px] p-6 shadow-card transform rotate-[1deg] relative mt-4 border-t-8 border-amber-200">
+                <div class="flex justify-between items-center mb-6">
+                    <span class="font-serif text-5xl text-amber-200 opacity-50">02</span>
+                    <h3 class="font-bold text-xl uppercase tracking-wide">Q2: Development</h3>
+                </div>
+                <ul class="space-y-4 font-sans text-sm text-stone-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="code-2" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                        <span>MVP Feature development sprints</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="code-2" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                        <span>UI/UX Interface prototyping</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="code-2" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                        <span>Internal Alpha testing phase 1</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Q3 Card -->
+            <div class="bg-white h-[480px] p-6 shadow-card transform rotate-[-0.5deg] relative border-t-8 border-emerald-200">
+                <div class="flex justify-between items-center mb-6">
+                    <span class="font-serif text-5xl text-emerald-200 opacity-50">03</span>
+                    <h3 class="font-bold text-xl uppercase tracking-wide">Q3: Expansion</h3>
+                </div>
+                <ul class="space-y-4 font-sans text-sm text-stone-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="scaling" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                        <span>Beta Launch to select partners</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="scaling" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                        <span>Performance optimization & load testing</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="scaling" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                        <span>Marketing campaign kickoff</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Q4 Card -->
+            <div class="bg-white h-[480px] p-6 shadow-card transform rotate-[1.5deg] relative mt-4 border-t-8 border-blue-200">
+                <div class="flex justify-between items-center mb-6">
+                    <span class="font-serif text-5xl text-blue-200 opacity-50">04</span>
+                    <h3 class="font-bold text-xl uppercase tracking-wide">Q4: Launch</h3>
+                </div>
+                <ul class="space-y-4 font-sans text-sm text-stone-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="rocket" class="w-5 h-5 text-blue-400 shrink-0"></i>
+                        <span>Global Public Release (v1.0)</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="rocket" class="w-5 h-5 text-blue-400 shrink-0"></i>
+                        <span>User feedback loop integration</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="rocket" class="w-5 h-5 text-blue-400 shrink-0"></i>
+                        <span>2025 Roadmap planning</span>
+                    </li>
+                </ul>
+                <!-- Note attached -->
+                <div class="absolute bottom-4 right-4 bg-yellow-100 p-3 shadow-md transform rotate-[-3deg] w-32">
+                    <p class="font-hand text-lg leading-none text-stone-700 text-center">Critical path!</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

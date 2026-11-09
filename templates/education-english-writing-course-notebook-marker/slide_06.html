@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- "English Writing Course" from Cue Slides: https://slides.heycue.io/templates/education-english-writing-course-notebook-marker | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice & Summary</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['Kalam', 'cursive'],
+                        'sans': ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'ink': '#2d3748',
+                        'marker-purple': '#e9d5ff',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <style>
+        .paper-texture {
+            background-color: #fdfbf7;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .corkboard {
+            border-top: 12px solid #78350f;
+            border-bottom: 12px solid #78350f;
+            background-color: #fdfbf7;
+        }
+    </style>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col paper-texture p-12 corkboard">
+        
+        <div class="flex h-full gap-12">
+            
+            <!-- Homework Card -->
+            <div class="w-1/2 flex flex-col justify-center">
+                <div class="relative bg-white p-10 shadow-xl rounded-sm transform rotate-1 border border-neutral-200">
+                    <!-- Pin -->
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-red-500 shadow-sm border border-red-700 z-20"></div>
+                    
+                    <h2 class="text-4xl font-hand font-bold text-neutral-800 mb-6 border-b-2 border-dashed border-neutral-300 pb-4">
+                        Homework
+                    </h2>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 border-2 border-neutral-400 rounded-md mt-1"></div>
+                            <div>
+                                <p class="font-hand text-xl font-bold text-neutral-800">Draft a 500-word essay</p>
+                                <p class="font-sans text-neutral-500 text-sm">Topic: "A memorable journey"</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 border-2 border-neutral-400 rounded-md mt-1"></div>
+                            <div>
+                                <p class="font-hand text-xl font-bold text-neutral-800">Highlight Active Verbs</p>
+                                <p class="font-sans text-neutral-500 text-sm">Use a green highlighter for every strong verb.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 border-2 border-neutral-400 rounded-md mt-1"></div>
+                            <div>
+                                <p class="font-hand text-xl font-bold text-neutral-800">Peer Review</p>
+                                <p class="font-sans text-neutral-500 text-sm">Exchange drafts with a partner on Friday.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Summary & Next Steps -->
+            <div class="w-1/2 flex flex-col justify-center gap-8">
+                
+                <div class="bg-marker-purple p-8 rounded-xl shadow-lg transform -rotate-2 relative">
+                    <h3 class="font-hand font-bold text-3xl text-purple-900 mb-2">Recap</h3>
+                    <div class="font-sans text-purple-900 space-y-2 font-medium">
+                        <p>1. Structure is your roadmap.</p>
+                        <p>2. Active voice drives the story.</p>
+                        <p>3. Specific words paint better pictures.</p>
+                    </div>
+                </div>
+
+                <div class="bg-neutral-800 p-8 rounded-xl shadow-lg text-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i data-lucide="calendar" class="w-32 h-32"></i>
+                    </div>
+                    <h3 class="font-hand font-bold text-3xl text-white mb-2">Next Session</h3>
+                    <p class="font-sans text-neutral-400 uppercase tracking-widest text-sm mb-4">Monday, 10:00 AM</p>
+                    <p class="font-bold text-2xl text-yellow-400">Persuasive Essays & Rhetoric</p>
+                    <p class="font-sans text-neutral-400 mt-2">Bring your drafts!</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

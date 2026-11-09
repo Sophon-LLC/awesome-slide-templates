@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- "Practice Guide" from Cue Slides: https://slides.heycue.io/templates/education-practice-guide-notebook-sketch | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Action Checklist Summary</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'pencil': '#374151',
+                    },
+                    backgroundImage: {
+                        'line-pattern': "repeating-linear-gradient(#fdfbf7, #fdfbf7 39px, #9ca3af 40px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-neutral-200 relative overflow-hidden flex items-center justify-center p-12">
+        
+        <!-- Clipboard Base -->
+        <div class="relative w-[500px] bg-[#8B5E3C] rounded-xl p-4 shadow-2xl flex flex-col items-center">
+            
+            <!-- Metal Clip -->
+            <div class="absolute -top-6 w-32 h-12 bg-gradient-to-b from-gray-300 to-gray-400 rounded-t-lg shadow-md border-b-4 border-gray-500 z-20 flex justify-center items-center">
+                 <div class="w-20 h-4 bg-gray-800 rounded-full opacity-20 mt-2"></div>
+            </div>
+
+            <!-- Paper Page -->
+            <div class="w-full bg-paper min-h-[600px] shadow-inner relative px-8 py-12 rotate-[-0.5deg]">
+                 <!-- Lined Paper Pattern -->
+                <div class="absolute inset-0 bg-line-pattern opacity-30 pointer-events-none mt-16 ml-8 mr-8 h-[500px]"></div>
+                <!-- Margin Line -->
+                <div class="absolute top-0 bottom-0 left-12 w-0.5 bg-red-300 opacity-50"></div>
+
+                <div class="relative z-10 pl-8">
+                    <h2 class="font-marker text-4xl text-pencil mb-8 underline decoration-wavy decoration-blue-300 decoration-2">To-Do List</h2>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4 group">
+                            <div class="w-6 h-6 border-2 border-pencil rounded-md flex items-center justify-center bg-white group-hover:bg-green-100 transition-colors cursor-pointer shadow-[2px_2px_0px_0px_#374151]">
+                                <i data-lucide="check" class="w-4 h-4 text-green-600 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            </div>
+                            <span class="font-hand text-2xl text-gray-800 leading-none pt-1">Create a weekly schedule</span>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                             <div class="w-6 h-6 border-2 border-pencil rounded-md flex items-center justify-center bg-white group-hover:bg-green-100 transition-colors cursor-pointer shadow-[2px_2px_0px_0px_#374151]">
+                                <i data-lucide="check" class="w-4 h-4 text-green-600 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            </div>
+                            <span class="font-hand text-2xl text-gray-800 leading-none pt-1">Select 3 topics for Active Recall</span>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                             <div class="w-6 h-6 border-2 border-pencil rounded-md flex items-center justify-center bg-white group-hover:bg-green-100 transition-colors cursor-pointer shadow-[2px_2px_0px_0px_#374151]">
+                                <i data-lucide="check" class="w-4 h-4 text-green-600 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            </div>
+                            <span class="font-hand text-2xl text-gray-800 leading-none pt-1">Teach a concept to a friend</span>
+                        </li>
+                         <li class="flex items-start gap-4 group">
+                             <div class="w-6 h-6 border-2 border-pencil rounded-md flex items-center justify-center bg-white group-hover:bg-green-100 transition-colors cursor-pointer shadow-[2px_2px_0px_0px_#374151]">
+                                <i data-lucide="check" class="w-4 h-4 text-green-600 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            </div>
+                            <span class="font-hand text-2xl text-gray-800 leading-none pt-1">Review notes using spaced repetition</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-12 transform -rotate-2 ml-4">
+                        <span class="font-marker text-3xl text-red-500 opacity-80 border-2 border-red-500 p-2 rounded-lg">KEEP GOING!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decor: Coffee Stain -->
+        <div class="absolute bottom-10 right-20 w-32 h-32 rounded-full border-[12px] border-[#a0744b] opacity-20 blur-[1px]"></div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

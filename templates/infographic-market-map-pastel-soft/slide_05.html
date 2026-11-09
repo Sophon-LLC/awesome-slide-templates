@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- "Market Map" from Cue Slides: https://slides.heycue.io/templates/infographic-market-map-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth Process Roadmap</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            bg: '#FDFCF0', // Creamy warm
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative bg-pastel-bg p-16 flex flex-col justify-center">
+        
+        <div class="text-center mb-16 relative z-10">
+            <h2 class="text-5xl font-extrabold text-slate-800 mb-4">Evolution Roadmap</h2>
+            <p class="text-xl text-slate-500 max-w-2xl mx-auto">The projected trajectory for market maturity over the next 5 years, moving from fragmentation to consolidation.</p>
+        </div>
+
+        <!-- Flow Container -->
+        <div class="relative w-full flex items-center justify-between px-8">
+            
+            <!-- Connecting Line Background -->
+            <div class="absolute top-1/2 left-0 w-full h-2 bg-slate-100 rounded-full -z-0"></div>
+            
+            <!-- Step 1 -->
+            <div class="relative z-10 flex flex-col items-center group">
+                <div class="w-24 h-24 bg-white border-4 border-indigo-100 rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300 group-hover:border-indigo-300">
+                    <i data-lucide="sprout" class="w-10 h-10 text-indigo-500"></i>
+                </div>
+                <div class="mt-6 text-center bg-white p-4 rounded-xl shadow-sm border border-indigo-50 w-64">
+                    <h3 class="text-lg font-bold text-slate-800">Emergence</h3>
+                    <p class="text-sm text-slate-500 mt-1">Niche startups enter with disruptive tech.</p>
+                </div>
+                <div class="absolute top-28 w-px h-8 bg-indigo-200"></div>
+            </div>
+
+            <!-- Arrow -->
+            <div class="relative z-0">
+                <i data-lucide="chevron-right" class="w-8 h-8 text-slate-300"></i>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative z-10 flex flex-col items-center group">
+                <div class="w-24 h-24 bg-white border-4 border-teal-100 rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300 group-hover:border-teal-300">
+                    <i data-lucide="zap" class="w-10 h-10 text-teal-500"></i>
+                </div>
+                <div class="mt-6 text-center bg-white p-4 rounded-xl shadow-sm border border-teal-50 w-64">
+                    <h3 class="text-lg font-bold text-slate-800">Rapid Growth</h3>
+                    <p class="text-sm text-slate-500 mt-1">Adoption scales; VC funding peaks.</p>
+                </div>
+                <div class="absolute top-28 w-px h-8 bg-teal-200"></div>
+            </div>
+
+             <!-- Arrow -->
+             <div class="relative z-0">
+                <i data-lucide="chevron-right" class="w-8 h-8 text-slate-300"></i>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative z-10 flex flex-col items-center group">
+                <div class="w-24 h-24 bg-white border-4 border-pink-100 rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300 group-hover:border-pink-300">
+                    <i data-lucide="layers" class="w-10 h-10 text-pink-500"></i>
+                </div>
+                <div class="mt-6 text-center bg-white p-4 rounded-xl shadow-sm border border-pink-50 w-64">
+                    <h3 class="text-lg font-bold text-slate-800">Consolidation</h3>
+                    <p class="text-sm text-slate-500 mt-1">M&A activity; winners emerge.</p>
+                </div>
+                <div class="absolute top-28 w-px h-8 bg-pink-200"></div>
+            </div>
+
+             <!-- Arrow -->
+             <div class="relative z-0">
+                <i data-lucide="chevron-right" class="w-8 h-8 text-slate-300"></i>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="relative z-10 flex flex-col items-center group">
+                <div class="w-24 h-24 bg-white border-4 border-purple-100 rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300 group-hover:border-purple-300">
+                    <i data-lucide="flag" class="w-10 h-10 text-purple-500"></i>
+                </div>
+                <div class="mt-6 text-center bg-white p-4 rounded-xl shadow-sm border border-purple-50 w-64">
+                    <h3 class="text-lg font-bold text-slate-800">Maturity</h3>
+                    <p class="text-sm text-slate-500 mt-1">Stable market; focus on efficiency.</p>
+                </div>
+                <div class="absolute top-28 w-px h-8 bg-purple-200"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

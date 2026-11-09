@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- "Option Comparison" from Cue Slides: https://slides.heycue.io/templates/infographic-option-comparison-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features Comparison Matrix</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-12 bg-indigo-50/30 text-slate-800">
+        
+        <div class="text-center mb-10">
+            <h2 class="text-4xl font-bold text-slate-800">Plan Feature Matrix</h2>
+            <p class="text-lg text-slate-500 mt-2">Detailed comparison of deliverables per tier.</p>
+        </div>
+
+        <div class="flex-1 grid grid-cols-3 gap-6 items-end h-full px-8">
+            
+            <!-- Card 1 -->
+            <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg h-[85%] flex flex-col">
+                <div class="mb-6">
+                    <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Basic</span>
+                    <h3 class="text-2xl font-bold text-slate-800 mt-2">Lean Start</h3>
+                    <p class="text-slate-400 text-sm mt-1">Essential tools for validation.</p>
+                </div>
+                <div class="text-4xl font-bold text-slate-800 mb-8">$5k<span class="text-lg text-slate-400 font-normal">/mo</span></div>
+                
+                <ul class="space-y-4 flex-1">
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-slate-100 text-slate-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">Market Research</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-slate-100 text-slate-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">Basic Prototyping</span>
+                    </li>
+                    <li class="flex items-center gap-3 opacity-50">
+                        <div class="p-1 rounded-full bg-slate-50 text-slate-300"><i data-lucide="minus" class="w-3 h-3"></i></div>
+                        <span class="text-slate-400">User Testing</span>
+                    </li>
+                    <li class="flex items-center gap-3 opacity-50">
+                        <div class="p-1 rounded-full bg-slate-50 text-slate-300"><i data-lucide="minus" class="w-3 h-3"></i></div>
+                        <span class="text-slate-400">Go-to-Market Plan</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Card 2 (Highlight) -->
+            <div class="bg-slate-800 rounded-3xl p-8 shadow-2xl h-[95%] flex flex-col relative transform -translate-y-2">
+                <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-indigo-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-md">
+                    Recommended
+                </div>
+                <div class="mb-6">
+                    <span class="bg-slate-700 text-indigo-300 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Pro</span>
+                    <h3 class="text-2xl font-bold text-white mt-2">Growth Accel</h3>
+                    <p class="text-slate-400 text-sm mt-1">Full suite for rapid scaling.</p>
+                </div>
+                <div class="text-4xl font-bold text-white mb-8">$12k<span class="text-lg text-slate-500 font-normal">/mo</span></div>
+                
+                <ul class="space-y-4 flex-1">
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-500 text-white"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-200 font-medium">Market Research</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-500 text-white"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-200 font-medium">High-Fi Prototyping</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-500 text-white"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-200 font-medium">User Testing (n=50)</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-500 text-white"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-200 font-medium">Go-to-Market Plan</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg h-[85%] flex flex-col">
+                <div class="mb-6">
+                    <span class="bg-indigo-50 text-indigo-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Enterprise</span>
+                    <h3 class="text-2xl font-bold text-slate-800 mt-2">Market Dom</h3>
+                    <p class="text-slate-400 text-sm mt-1">Comprehensive integration.</p>
+                </div>
+                <div class="text-4xl font-bold text-slate-800 mb-8">$25k<span class="text-lg text-slate-400 font-normal">/mo</span></div>
+                
+                <ul class="space-y-4 flex-1">
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-100 text-indigo-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">All Pro Features</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-100 text-indigo-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">Dedicated Team</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-100 text-indigo-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">24/7 Priority Support</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="p-1 rounded-full bg-indigo-100 text-indigo-600"><i data-lucide="check" class="w-3 h-3"></i></div>
+                        <span class="text-slate-600 font-medium">Custom Integrations</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

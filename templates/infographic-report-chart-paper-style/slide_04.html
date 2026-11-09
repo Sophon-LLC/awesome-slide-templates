@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- "Report Chart" from Cue Slides: https://slides.heycue.io/templates/infographic-report-chart-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Satisfaction Analysis</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2D2D2D',
+                        accent: '#C2410C',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Source Sans 3"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex flex-col p-14">
+        
+        <div class="mb-10 text-center">
+            <h2 class="text-4xl font-serif font-bold text-ink mb-3">Customer Satisfaction Analysis</h2>
+            <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+        </div>
+
+        <div class="flex gap-12 h-full">
+            <!-- Left: Chart -->
+            <div class="w-7/12 bg-white rounded-xl shadow-lg border border-stone-100 p-8 flex flex-col">
+                <h3 class="text-xl font-serif font-bold text-stone-700 mb-6">CSAT Score by Category</h3>
+                <div id="csatBarChart" class="flex-grow w-full"></div>
+            </div>
+
+            <!-- Right: Qualitative Feedback -->
+            <div class="w-5/12 flex flex-col gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-green-500">
+                    <div class="flex items-start gap-4">
+                        <div class="p-2 bg-green-50 rounded-full text-green-600 mt-1">
+                            <i data-lucide="quote" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="font-serif italic text-lg text-stone-700 mb-3">"The new reporting dashboard is a game changer. We can finally visualize our data in real-time."</p>
+                            <p class="text-xs font-bold text-stone-400 uppercase tracking-widest">Enterprise Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-orange-500">
+                    <div class="flex items-start gap-4">
+                        <div class="p-2 bg-orange-50 rounded-full text-orange-600 mt-1">
+                            <i data-lucide="lightbulb" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-800 mb-2 font-sans">Top Requested Feature</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">42% of mid-market users requested deeper integration with third-party CRM tools for Q1 2025.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-grow bg-stone-800 rounded-xl shadow-md p-6 text-white flex flex-col justify-center items-center text-center">
+                    <p class="text-stone-400 text-sm uppercase tracking-widest mb-2">Overall Satisfaction</p>
+                    <p class="text-6xl font-serif font-bold mb-2">4.8<span class="text-2xl text-stone-500">/5</span></p>
+                    <div class="flex gap-1 text-yellow-400">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                const chartElement = document.getElementById("csatBarChart");
+                if (typeof ApexCharts === 'undefined' || !chartElement) return;
+
+                const scores = [4.8, 4.6, 4.5, 4.2, 3.9];
+                const categories = ["Ease of Use", "Customer Support", "Reliability", "Features", "Pricing"];
+
+                if (!scores || scores.length === 0) return;
+
+                const options = {
+                    series: [{
+                        name: 'CSAT Score',
+                        data: scores
+                    }],
+                    chart: {
+                        type: 'bar',
+                        height: '100%',
+                        fontFamily: '"Source Sans 3", sans-serif',
+                        toolbar: { show: false }
+                    },
+                    plotOptions: {
+                        bar: {
+                            borderRadius: 4,
+                            horizontal: true,
+                            barHeight: '60%',
+                            distributed: true
+                        }
+                    },
+                    colors: ['#16a34a', '#22c55e', '#4ade80', '#fbbf24', '#f87171'],
+                    dataLabels: {
+                        enabled: true,
+                        textAnchor: 'start',
+                        style: {
+                            colors: ['#fff'],
+                            fontSize: '14px',
+                            fontFamily: '"Source Sans 3", sans-serif'
+                        },
+                        formatter: function (val, opt) {
+                            return val + " / 5"
+                        },
+                        offsetX: 0,
+                    },
+                    xaxis: {
+                        categories: categories,
+                        max: 5,
+                        labels: {
+                            style: { fontSize: '12px' }
+                        }
+                    },
+                    yaxis: {
+                        labels: {
+                            style: {
+                                fontSize: '14px',
+                                fontFamily: '"Source Sans 3", sans-serif',
+                                fontWeight: 600,
+                                colors: ['#44403c']
+                            }
+                        }
+                    },
+                    grid: {
+                        xaxis: { lines: { show: true } },
+                        yaxis: { lines: { show: false } },
+                        padding: { top: 0, right: 0, bottom: 0, left: 10 }
+                    },
+                    legend: { show: false },
+                    tooltip: {
+                        theme: 'light',
+                        y: {
+                            formatter: function (val) { return val + " Stars" }
+                        }
+                    }
+                };
+
+                const chart = new ApexCharts(chartElement, options);
+                chart.render();
+            }, 100);
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

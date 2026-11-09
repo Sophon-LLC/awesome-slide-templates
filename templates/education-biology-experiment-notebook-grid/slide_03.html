@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- "Biology Experiment" from Cue Slides: https://slides.heycue.io/templates/education-biology-experiment-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experimental Procedure</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'notebook-paper': '#fdfbf7',
+                        'ink-blue': '#1e3a8a',
+                        'marker-green': '#dcfce7',
+                    },
+                    fontFamily: {
+                        'hand': ['"Architects Daughter"', 'cursive'],
+                        'sans': ['"Nunito"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-12 bg-notebook-paper" style="background-size: 40px 40px; background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px);">
+        
+        <!-- Header -->
+        <div class="mb-10 text-center relative">
+            <h2 class="font-hand text-5xl text-ink-blue relative z-10 inline-block">
+                Methodology
+                <div class="absolute bottom-2 left-0 w-full h-4 bg-marker-green -z-10 opacity-70 transform -rotate-1 rounded"></div>
+            </h2>
+        </div>
+
+        <!-- Timeline / Flow -->
+        <div class="flex-1 flex items-center justify-between px-4 relative">
+            
+            <!-- Connecting Line -->
+            <div class="absolute top-1/2 left-10 right-10 h-1 bg-gray-300 border-b border-dashed border-gray-400 z-0"></div>
+
+            <!-- Step 1 -->
+            <div class="w-64 h-80 bg-white rounded-xl shadow-lg border-2 border-gray-200 z-10 flex flex-col p-6 transform -rotate-2 hover:rotate-0 transition-transform duration-300">
+                <div class="w-12 h-12 bg-ink-blue text-white rounded-full flex items-center justify-center font-hand text-2xl font-bold absolute -top-6 left-1/2 -translate-x-1/2 border-4 border-white">1</div>
+                <div class="mt-4 flex-1 flex flex-col items-center text-center">
+                    <div class="bg-orange-100 p-4 rounded-full mb-4">
+                        <i data-lucide="utensils" class="w-8 h-8 text-orange-600"></i>
+                    </div>
+                    <h3 class="font-hand text-2xl font-bold text-gray-800 mb-2">Prepare</h3>
+                    <p class="font-sans text-lg text-gray-600 leading-tight">Cut potatoes into identical strips (approx. 5cm x 1cm).</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="w-64 h-80 bg-white rounded-xl shadow-lg border-2 border-gray-200 z-10 flex flex-col p-6 transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="w-12 h-12 bg-ink-blue text-white rounded-full flex items-center justify-center font-hand text-2xl font-bold absolute -top-6 left-1/2 -translate-x-1/2 border-4 border-white">2</div>
+                <div class="mt-4 flex-1 flex flex-col items-center text-center">
+                    <div class="bg-blue-100 p-4 rounded-full mb-4">
+                        <i data-lucide="scale" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="font-hand text-2xl font-bold text-gray-800 mb-2">Measure Initial</h3>
+                    <p class="font-sans text-lg text-gray-600 leading-tight">Weigh each strip precisely and record the initial mass.</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="w-64 h-80 bg-white rounded-xl shadow-lg border-2 border-gray-200 z-10 flex flex-col p-6 transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="w-12 h-12 bg-ink-blue text-white rounded-full flex items-center justify-center font-hand text-2xl font-bold absolute -top-6 left-1/2 -translate-x-1/2 border-4 border-white">3</div>
+                <div class="mt-4 flex-1 flex flex-col items-center text-center">
+                    <div class="bg-purple-100 p-4 rounded-full mb-4">
+                        <i data-lucide="clock" class="w-8 h-8 text-purple-600"></i>
+                    </div>
+                    <h3 class="font-hand text-2xl font-bold text-gray-800 mb-2">Submerge</h3>
+                    <p class="font-sans text-lg text-gray-600 leading-tight">Place strips in varying sucrose solutions for 30 minutes.</p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="w-64 h-80 bg-white rounded-xl shadow-lg border-2 border-gray-200 z-10 flex flex-col p-6 transform rotate-2 hover:rotate-0 transition-transform duration-300">
+                <div class="w-12 h-12 bg-ink-blue text-white rounded-full flex items-center justify-center font-hand text-2xl font-bold absolute -top-6 left-1/2 -translate-x-1/2 border-4 border-white">4</div>
+                <div class="mt-4 flex-1 flex flex-col items-center text-center">
+                    <div class="bg-green-100 p-4 rounded-full mb-4">
+                        <i data-lucide="clipboard-check" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="font-hand text-2xl font-bold text-gray-800 mb-2">Measure Final</h3>
+                    <p class="font-sans text-lg text-gray-600 leading-tight">Blot dry, weigh again, and calculate % change.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

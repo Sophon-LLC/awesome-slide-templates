@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<!-- "Report Chart" from Cue Slides: https://slides.heycue.io/templates/infographic-report-chart-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Market Distribution</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2D2D2D',
+                        accent: '#C2410C',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Source Sans 3"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex p-16 items-center">
+        
+        <div class="w-5/12 pr-12 z-10 flex flex-col justify-center">
+            <div class="mb-8">
+                <span class="inline-block border-b border-accent pb-1 text-accent font-sans font-bold tracking-widest uppercase text-xs mb-3">Global Reach</span>
+                <h2 class="text-5xl font-serif font-bold text-ink leading-tight mb-6">Regional Sales Distribution</h2>
+                <p class="text-stone-600 font-sans text-lg leading-relaxed">
+                    North America continues to dominate our portfolio, contributing nearly half of total revenue. European markets have shown a steady 15% growth quarter-over-quarter.
+                </p>
+            </div>
+            
+            <div class="space-y-4 font-sans">
+                <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-stone-100">
+                    <div class="w-3 h-12 bg-blue-600 rounded-full"></div>
+                    <div>
+                        <p class="text-sm text-stone-500">Top Performer</p>
+                        <p class="font-bold text-ink text-xl">North America</p>
+                    </div>
+                    <div class="ml-auto font-bold text-2xl text-blue-600">45%</div>
+                </div>
+                <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-stone-100">
+                    <div class="w-3 h-12 bg-teal-500 rounded-full"></div>
+                    <div>
+                        <p class="text-sm text-stone-500">Fastest Growth</p>
+                        <p class="font-bold text-ink text-xl">Europe</p>
+                    </div>
+                    <div class="ml-auto font-bold text-2xl text-teal-500">30%</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-7/12 h-full relative z-10 flex items-center justify-center">
+            <div class="bg-white p-6 rounded-2xl shadow-xl border border-stone-100 w-full h-[500px] flex items-center justify-center relative">
+                <!-- Decorative paper corners -->
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-stone-100 to-transparent rounded-tr-2xl"></div>
+                <div class="absolute bottom-0 left-0 w-16 h-16 bg-gradient-to-tr from-stone-100 to-transparent rounded-bl-2xl"></div>
+                
+                <div id="regionDonutChart" class="w-full h-full"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                const chartElement = document.getElementById("regionDonutChart");
+                if (typeof ApexCharts === 'undefined' || !chartElement) return;
+
+                const chartSeries = [45, 30, 15, 10];
+                const chartLabels = ["North America", "Europe", "Asia Pacific", "Rest of World"];
+
+                if (!chartSeries || chartSeries.length === 0) return;
+
+                const options = {
+                    series: chartSeries,
+                    labels: chartLabels,
+                    chart: {
+                        type: 'donut',
+                        height: '100%',
+                        fontFamily: '"Source Sans 3", sans-serif',
+                        background: 'transparent'
+                    },
+                    colors: ['#2563eb', '#14b8a6', '#f59e0b', '#64748b'],
+                    plotOptions: {
+                        pie: {
+                            donut: {
+                                size: '70%',
+                                labels: {
+                                    show: true,
+                                    name: {
+                                        show: true,
+                                        fontSize: '16px',
+                                        fontFamily: '"Playfair Display", serif',
+                                        color: '#475569',
+                                        offsetY: -10
+                                    },
+                                    value: {
+                                        show: true,
+                                        fontSize: '36px',
+                                        fontFamily: '"Source Sans 3", sans-serif',
+                                        fontWeight: 600,
+                                        color: '#1e293b',
+                                        offsetY: 16,
+                                        formatter: function (val) {
+                                            return val + "%"
+                                        }
+                                    },
+                                    total: {
+                                        show: true,
+                                        label: 'Total Share',
+                                        fontSize: '14px',
+                                        fontFamily: '"Playfair Display", serif',
+                                        color: '#64748b',
+                                        formatter: function (w) {
+                                            return "100%"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    dataLabels: { enabled: false },
+                    legend: {
+                        show: true,
+                        position: 'bottom',
+                        horizontalAlign: 'center',
+                        fontSize: '14px',
+                        markers: { radius: 12 },
+                        itemMargin: { horizontal: 10, vertical: 5 }
+                    },
+                    stroke: { show: false },
+                    tooltip: {
+                        enabled: true,
+                        theme: 'light',
+                        style: { fontSize: '14px', fontFamily: '"Source Sans 3", sans-serif' }
+                    }
+                };
+
+                const chart = new ApexCharts(chartElement, options);
+                chart.render();
+            }, 100);
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

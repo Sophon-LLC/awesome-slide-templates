@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- "Market Map" from Cue Slides: https://slides.heycue.io/templates/infographic-market-map-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Market Ecosystem Map</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            pink: '#FDE2E4',
+                            blue: '#C5E1F5',
+                            mint: '#D1F2EB',
+                            lavender: '#E1D5E7',
+                            peach: '#FAD7A0',
+                            slate: '#475569',
+                            bg: '#F8FAFC'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative bg-pastel-bg text-pastel-slate">
+        <!-- Abstract Background Shapes -->
+        <div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-pastel-pink rounded-full blur-3xl opacity-60"></div>
+        <div class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-pastel-blue rounded-full blur-3xl opacity-60"></div>
+        <div class="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-pastel-mint rounded-full blur-3xl opacity-50"></div>
+
+        <!-- Content Container -->
+        <div class="relative z-10 w-full h-full flex flex-col justify-center items-center text-center p-20">
+            <div class="mb-6 inline-flex items-center gap-2 px-4 py-2 bg-white/60 backdrop-blur-sm rounded-full border border-white/50 shadow-sm">
+                <i data-lucide="map" class="w-5 h-5 text-indigo-500"></i>
+                <span class="text-sm font-semibold tracking-wide text-indigo-600 uppercase">Strategic Overview</span>
+            </div>
+            
+            <h1 class="text-7xl font-extrabold tracking-tight mb-6 leading-tight text-slate-800">
+                2024 Market<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500">Ecosystem Map</span>
+            </h1>
+            
+            <p class="text-2xl font-light text-slate-600 max-w-3xl mb-12">
+                A visual landscape analysis of emerging sectors, competitive positioning, and future growth vectors in the digital economy.
+            </p>
+
+            <div class="flex gap-6">
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center text-pink-500 transform rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <i data-lucide="pie-chart" class="w-8 h-8"></i>
+                    </div>
+                    <span class="text-sm font-medium">Analysis</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center text-purple-500 transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <i data-lucide="compass" class="w-8 h-8"></i>
+                    </div>
+                    <span class="text-sm font-medium">Trends</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center text-teal-500 transform rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <i data-lucide="trending-up" class="w-8 h-8"></i>
+                    </div>
+                    <span class="text-sm font-medium">Growth</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

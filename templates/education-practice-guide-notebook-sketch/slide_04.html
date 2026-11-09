@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- "Practice Guide" from Cue Slides: https://slides.heycue.io/templates/education-practice-guide-notebook-sketch | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Feynman Technique Process</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'pencil': '#374151',
+                    },
+                    backgroundImage: {
+                        'dots-pattern': "radial-gradient(#d1d5db 1.5px, transparent 1.5px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper relative overflow-hidden flex flex-col items-center pt-10 px-10">
+        <!-- Dot Grid Background -->
+        <div class="absolute inset-0 bg-dots-pattern bg-[length:24px_24px] opacity-60"></div>
+
+        <h2 class="relative z-10 font-marker text-5xl text-pencil mb-16 text-center">
+            The Feynman Technique
+            <span class="block text-2xl font-hand text-blue-600 mt-2">Deep learning through simplification</span>
+        </h2>
+
+        <!-- Cyclic Process Diagram -->
+        <div class="relative z-10 flex flex-wrap justify-center items-center gap-8 w-full max-w-5xl">
+            
+            <!-- Step 1 -->
+            <div class="w-60 h-64 bg-white border-2 border-gray-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-[4px_4px_0px_0px_#1f2937] relative group hover:-translate-y-1 transition-transform duration-300">
+                <div class="absolute -top-4 bg-purple-100 text-purple-800 px-3 py-1 border border-purple-300 rounded-full font-hand font-bold text-lg">Step 1</div>
+                <div class="bg-gray-100 p-3 rounded-full mb-4">
+                    <i data-lucide="mouse-pointer-click" class="w-8 h-8 text-gray-700"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-2 font-hand">Choose Concept</h3>
+                <p class="text-gray-600 text-sm font-body">Pick a topic you want to understand and write it at the top of a page.</p>
+            </div>
+
+            <!-- Arrow 1 -->
+            <div class="text-gray-400">
+                <i data-lucide="arrow-right" class="w-8 h-8"></i>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="w-60 h-64 bg-white border-2 border-gray-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-[4px_4px_0px_0px_#1f2937] relative group hover:-translate-y-1 transition-transform duration-300">
+                <div class="absolute -top-4 bg-green-100 text-green-800 px-3 py-1 border border-green-300 rounded-full font-hand font-bold text-lg">Step 2</div>
+                <div class="bg-gray-100 p-3 rounded-full mb-4">
+                    <i data-lucide="baby" class="w-8 h-8 text-gray-700"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-2 font-hand">Teach a Child</h3>
+                <p class="text-gray-600 text-sm font-body">Explain it in simple terms. Avoid jargon. Use analogies.</p>
+            </div>
+
+             <!-- Arrow 2 -->
+             <div class="text-gray-400">
+                <i data-lucide="arrow-right" class="w-8 h-8"></i>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="w-60 h-64 bg-white border-2 border-gray-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-[4px_4px_0px_0px_#1f2937] relative group hover:-translate-y-1 transition-transform duration-300">
+                 <div class="absolute -top-4 bg-orange-100 text-orange-800 px-3 py-1 border border-orange-300 rounded-full font-hand font-bold text-lg">Step 3</div>
+                <div class="bg-gray-100 p-3 rounded-full mb-4">
+                    <i data-lucide="book-open-check" class="w-8 h-8 text-gray-700"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-2 font-hand">Identify Gaps</h3>
+                <p class="text-gray-600 text-sm font-body">Go back to the source material when you get stuck.</p>
+            </div>
+
+            <!-- Arrow 3 -->
+            <div class="text-gray-400">
+                <i data-lucide="arrow-right" class="w-8 h-8"></i>
+            </div>
+
+            <!-- Step 4 -->
+             <div class="w-60 h-64 bg-white border-2 border-gray-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-[4px_4px_0px_0px_#1f2937] relative group hover:-translate-y-1 transition-transform duration-300">
+                 <div class="absolute -top-4 bg-blue-100 text-blue-800 px-3 py-1 border border-blue-300 rounded-full font-hand font-bold text-lg">Step 4</div>
+                <div class="bg-gray-100 p-3 rounded-full mb-4">
+                    <i data-lucide="filter" class="w-8 h-8 text-gray-700"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-2 font-hand">Simplify</h3>
+                <p class="text-gray-600 text-sm font-body">Refine your explanation until it is clear and concise.</p>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 right-24 transform rotate-12">
+            <div class="bg-yellow-200 p-4 w-48 shadow-lg border-2 border-yellow-300 rotate-6 text-sm font-hand">
+                <p class="text-gray-800">"If you can't explain it simply, you don't understand it well enough." — Einstein</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- "Product Flow" from Cue Slides: https://slides.heycue.io/templates/infographic-product-flow-sketch-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Flow Blueprint</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                    },
+                    colors: {
+                        'paper': '#fffdf5',
+                        'ink': '#2d2d2d',
+                        'highlight': '#fef08a',
+                        'accent-blue': '#93c5fd',
+                        'accent-red': '#fca5a5',
+                    },
+                    boxShadow: {
+                        'sketch': '4px 4px 0px 0px #2d2d2d',
+                        'sketch-lg': '8px 8px 0px 0px #2d2d2d',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper text-ink overflow-hidden relative flex flex-col p-16 font-hand">
+        <!-- Decor: Corner Tape -->
+        <div class="absolute top-[-20px] left-[50%] -translate-x-1/2 w-48 h-12 bg-yellow-200/50 rotate-[-2deg] shadow-sm z-10 backdrop-blur-sm"></div>
+
+        <!-- Grid Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#2d2d2d 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+        <div class="flex-1 flex flex-col justify-center items-center text-center z-10 relative">
+            
+            <!-- Sketchy Illustration -->
+            <div class="mb-8 relative">
+                <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="animate-pulse-slow">
+                    <path d="M100 20C100 20 60 50 60 100C60 150 100 180 100 180M100 20C100 20 140 50 140 100C140 150 100 180 100 180" stroke="#2d2d2d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M60 100H140" stroke="#2d2d2d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 10"/>
+                    <circle cx="100" cy="100" r="15" fill="#fef08a" stroke="#2d2d2d" stroke-width="3"/>
+                    <path d="M160 40L140 60M40 40L60 60M160 160L140 140M40 160L60 140" stroke="#2d2d2d" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <!-- Badge -->
+                <div class="absolute -right-12 -top-4 bg-accent-red text-white text-lg px-4 py-1 rounded-full border-2 border-ink shadow-sketch -rotate-12 font-marker">
+                    v2.0
+                </div>
+            </div>
+
+            <h1 class="text-7xl font-marker text-ink mb-6 tracking-wide drop-shadow-sm">
+                Product <span class="bg-highlight px-4 py-1 -rotate-2 inline-block border-2 border-transparent hover:border-ink transition-all">Flow</span> Blueprint
+            </h1>
+            
+            <p class="text-3xl max-w-2xl mx-auto leading-relaxed border-b-2 border-dashed border-ink/30 pb-4">
+                Mapping the user journey from <span class="text-blue-600 font-bold">ideation</span> to <span class="text-green-600 font-bold">execution</span>.
+            </p>
+
+            <div class="mt-12 flex gap-6">
+                <div class="flex items-center gap-2 text-xl bg-white border-2 border-ink px-4 py-2 rounded-lg shadow-sketch">
+                    <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                    <span>Sketch Phase</span>
+                </div>
+                <div class="flex items-center gap-2 text-xl bg-white border-2 border-ink px-4 py-2 rounded-lg shadow-sketch">
+                    <i data-lucide="share-2" class="w-6 h-6"></i>
+                    <span>Process Logic</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 right-8 text-xl text-gray-500 font-marker rotate-[-4deg]">
+            Designed by Strategy Team
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

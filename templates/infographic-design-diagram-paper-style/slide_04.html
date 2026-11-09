@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- "Design Diagram" from Cue Slides: https://slides.heycue.io/templates/infographic-design-diagram-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System Metrics</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: {
+                            bg: '#F9F7F2',
+                            card: '#FFFFFF',
+                            text: '#2D2A26',
+                            muted: '#8A8883',
+                            accent: '#E65F5C',
+                            blue: '#4A90E2',
+                            yellow: '#F5A623',
+                            green: '#7ED321'
+                        }
+                    },
+                    boxShadow: {
+                        'paper-float': '0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)',
+                        'inset': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col bg-paper-bg text-paper-text p-16">
+        
+        <div class="grid grid-cols-12 gap-12 h-full">
+            
+            <div class="col-span-5 flex flex-col justify-center">
+                <div class="mb-10">
+                    <span class="text-paper-green font-bold tracking-widest uppercase text-sm mb-2 block">Performance</span>
+                    <h2 class="text-5xl font-bold text-paper-text mb-6">Component Usage</h2>
+                    <p class="text-paper-muted text-lg leading-relaxed">
+                        Adoption rates of core UI components across the platform indicate a shift towards modular design patterns.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-paper-float border border-gray-100 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-bold text-paper-text">Total Instances</span>
+                        <span class="text-paper-green font-bold">+24%</span>
+                    </div>
+                    <div class="text-3xl font-bold text-paper-text">14,250</div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-4 rounded-lg border border-gray-100 shadow-sm flex items-center gap-3">
+                        <div class="w-3 h-3 rounded-full bg-paper-blue"></div>
+                        <span class="text-sm font-medium">Buttons (45%)</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-100 shadow-sm flex items-center gap-3">
+                        <div class="w-3 h-3 rounded-full bg-paper-accent"></div>
+                        <span class="text-sm font-medium">Cards (30%)</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-100 shadow-sm flex items-center gap-3">
+                        <div class="w-3 h-3 rounded-full bg-paper-yellow"></div>
+                        <span class="text-sm font-medium">Inputs (15%)</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-100 shadow-sm flex items-center gap-3">
+                        <div class="w-3 h-3 rounded-full bg-paper-green"></div>
+                        <span class="text-sm font-medium">Modals (10%)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-span-7 relative flex items-center justify-center">
+                <div class="absolute inset-0 bg-white rounded-3xl shadow-inset border border-gray-200 transform rotate-1"></div>
+                
+                <div class="relative w-full h-full p-8 flex items-center justify-center">
+                    <div id="designSystemChart" class="w-full h-[500px]"></div>
+                    
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center pointer-events-none">
+                        <div class="text-4xl font-bold text-paper-text">100%</div>
+                        <div class="text-sm text-paper-muted font-medium uppercase tracking-wider">Adoption</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+
+            setTimeout(function () {
+                const chartElement = document.getElementById("designSystemChart");
+
+                if (typeof ApexCharts === "undefined" || !chartElement) {
+                    console.error("ApexCharts.js or chart element is missing.");
+                    return;
+                }
+
+                const chartSeries = [45, 30, 15, 10]; 
+                const chartLabels = ["Buttons", "Cards", "Inputs", "Modals"];
+
+                if (!chartSeries || chartSeries.length === 0) {
+                    console.error("FATAL ERROR: Chart series data is empty.");
+                    return;
+                }
+
+                const options = {
+                    series: chartSeries,
+                    labels: chartLabels,
+                    chart: {
+                        type: "donut",
+                        height: "100%",
+                        fontFamily: 'DM Sans, sans-serif',
+                        background: "transparent",
+                        toolbar: { show: false },
+                        animations: {
+                            enabled: true,
+                            easing: 'easeinout',
+                            speed: 800,
+                        }
+                    },
+                    colors: ["#4A90E2", "#E65F5C", "#F5A623", "#7ED321"],
+                    stroke: {
+                        show: true,
+                        colors: ['#ffffff'],
+                        width: 8,
+                        dashArray: 0, 
+                    },
+                    plotOptions: {
+                        pie: {
+                            donut: {
+                                size: "75%",
+                                labels: {
+                                    show: false,
+                                },
+                            },
+                        },
+                    },
+                    dataLabels: {
+                        enabled: false,
+                    },
+                    legend: {
+                        show: false,
+                    },
+                    tooltip: {
+                        enabled: true,
+                        theme: 'light',
+                        style: {
+                            fontSize: '14px',
+                            fontFamily: 'DM Sans, sans-serif',
+                        },
+                        y: {
+                            formatter: function (val) {
+                                return val + "%";
+                            },
+                        },
+                    },
+                };
+
+                const chart = new ApexCharts(chartElement, options);
+                chart.render();
+            }, 100);
+        });
+    </script>
+</body>
+</html>

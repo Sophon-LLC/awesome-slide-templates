@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- "English Writing Course" from Cue Slides: https://slides.heycue.io/templates/education-english-writing-course-notebook-marker | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Objectives</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['Kalam', 'cursive'],
+                        'sans': ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'ink': '#2d3748',
+                        'marker-yellow': '#fef08a',
+                        'marker-blue': '#bfdbfe',
+                        'marker-pink': '#fbcfe8',
+                        'marker-green': '#bbf7d0',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <style>
+        .paper-texture {
+            background-color: #fdfbf7;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .tape {
+            background-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40%;
+            height: 35px;
+            z-index: 10;
+            backdrop-filter: blur(2px);
+        }
+    </style>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col paper-texture p-16">
+        <!-- Header -->
+        <header class="mb-12 flex items-center gap-4">
+            <div class="bg-neutral-800 text-white p-3 rounded-lg">
+                <i data-lucide="list-checks" class="w-8 h-8"></i>
+            </div>
+            <h2 class="text-5xl font-hand font-bold text-neutral-800 relative inline-block">
+                Today's Agenda
+                <span class="absolute bottom-1 left-0 w-full h-3 bg-marker-green -z-10 opacity-60 transform -rotate-1 skew-x-12"></span>
+            </h2>
+        </header>
+
+        <!-- Sticky Notes Grid -->
+        <div class="flex-1 grid grid-cols-3 gap-12 items-center justify-center px-8">
+            
+            <!-- Note 1 -->
+            <div class="relative bg-marker-yellow p-8 shadow-xl transform -rotate-2 hover:scale-105 transition-transform duration-300 h-80 flex flex-col">
+                <div class="tape"></div>
+                <div class="flex items-center gap-3 mb-4 text-neutral-700">
+                    <span class="font-hand font-bold text-2xl">01.</span>
+                    <i data-lucide="brain-circuit" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-hand font-bold text-3xl mb-4 text-neutral-900 leading-tight">Structured Thinking</h3>
+                <p class="font-sans text-lg text-neutral-800 leading-relaxed">
+                    Learn how to organize your ideas into a coherent flow before writing a single word.
+                </p>
+                <div class="mt-auto pt-4 border-t border-neutral-900/10">
+                    <span class="font-hand text-neutral-600 text-sm">Critical Foundation</span>
+                </div>
+            </div>
+
+            <!-- Note 2 -->
+            <div class="relative bg-marker-blue p-8 shadow-xl transform rotate-1 hover:scale-105 transition-transform duration-300 h-80 flex flex-col">
+                <div class="tape"></div>
+                <div class="flex items-center gap-3 mb-4 text-neutral-700">
+                    <span class="font-hand font-bold text-2xl">02.</span>
+                    <i data-lucide="sparkles" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-hand font-bold text-3xl mb-4 text-neutral-900 leading-tight">Vocabulary Expansion</h3>
+                <p class="font-sans text-lg text-neutral-800 leading-relaxed">
+                    Replace weak verbs and repetitive adjectives with powerful, precise language.
+                </p>
+                <div class="mt-auto pt-4 border-t border-neutral-900/10">
+                    <span class="font-hand text-neutral-600 text-sm">Style Booster</span>
+                </div>
+            </div>
+
+            <!-- Note 3 -->
+            <div class="relative bg-marker-pink p-8 shadow-xl transform -rotate-1 hover:scale-105 transition-transform duration-300 h-80 flex flex-col">
+                <div class="tape"></div>
+                <div class="flex items-center gap-3 mb-4 text-neutral-700">
+                    <span class="font-hand font-bold text-2xl">03.</span>
+                    <i data-lucide="wrench" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-hand font-bold text-3xl mb-4 text-neutral-900 leading-tight">Grammar Mechanics</h3>
+                <p class="font-sans text-lg text-neutral-800 leading-relaxed">
+                    Master active voice, punctuation nuances, and sentence variety for impact.
+                </p>
+                <div class="mt-auto pt-4 border-t border-neutral-900/10">
+                    <span class="font-hand text-neutral-600 text-sm">Technical Skills</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

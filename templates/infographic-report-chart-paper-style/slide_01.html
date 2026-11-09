@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- "Report Chart" from Cue Slides: https://slides.heycue.io/templates/infographic-report-chart-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Summary - Annual Report</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2D2D2D',
+                        'paper-shadow': 'rgba(0, 0, 0, 0.08)',
+                        accent: '#C2410C',
+                        secondary: '#475569'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Source Sans 3"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex flex-col p-12 text-ink">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-stone-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-orange-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 translate-y-1/3 -translate-x-1/3"></div>
+
+        <header class="relative z-10 mb-10 flex justify-between items-end border-b-2 border-stone-200 pb-6">
+            <div>
+                <p class="text-accent font-sans font-semibold tracking-widest uppercase text-sm mb-2">2024 Fiscal Year</p>
+                <h1 class="text-5xl font-serif font-bold text-ink">Executive Summary</h1>
+            </div>
+            <div class="text-right">
+                <p class="text-secondary font-sans text-lg">Annual Performance Overview</p>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-3 gap-8 relative z-10 h-full">
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-stone-100 flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-3 bg-orange-50 rounded-full text-accent">
+                            <i data-lucide="trending-up" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-green-600 font-sans font-bold bg-green-50 px-2 py-1 rounded text-sm">+18.5%</span>
+                    </div>
+                    <h3 class="text-secondary font-sans text-lg mb-1">Total Revenue</h3>
+                    <p class="text-5xl font-serif font-bold text-ink">$4.2M</p>
+                </div>
+                <div class="mt-6 pt-6 border-t border-stone-100">
+                    <p class="text-sm text-secondary leading-relaxed">Exceeded Q4 projections by leveraging new market channels in APAC regions.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-stone-100 flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-3 bg-blue-50 rounded-full text-blue-600">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-green-600 font-sans font-bold bg-green-50 px-2 py-1 rounded text-sm">+8.2%</span>
+                    </div>
+                    <h3 class="text-secondary font-sans text-lg mb-1">Active Users</h3>
+                    <p class="text-5xl font-serif font-bold text-ink">85.4k</p>
+                </div>
+                <div class="mt-6 pt-6 border-t border-stone-100">
+                    <p class="text-sm text-secondary leading-relaxed">User retention stabilized at 92% following the platform UI overhaul.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-stone-100 flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-3 bg-purple-50 rounded-full text-purple-600">
+                            <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        </span>
+                        <span class="text-red-500 font-sans font-bold bg-red-50 px-2 py-1 rounded text-sm">-2.1%</span>
+                    </div>
+                    <h3 class="text-secondary font-sans text-lg mb-1">Avg. Order Value</h3>
+                    <p class="text-5xl font-serif font-bold text-ink">$142</p>
+                </div>
+                <div class="mt-6 pt-6 border-t border-stone-100">
+                    <p class="text-sm text-secondary leading-relaxed">Slight dip due to seasonal promotional pricing, expected to recover in Q1.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-10 flex justify-between items-center text-sm text-stone-400 font-sans relative z-10">
+            <span>Confidential Report</span>
+            <span>Generated on Oct 24, 2024</span>
+        </footer>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

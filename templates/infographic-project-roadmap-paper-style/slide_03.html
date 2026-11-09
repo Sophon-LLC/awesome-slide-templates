@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- "Project Roadmap" from Cue Slides: https://slides.heycue.io/templates/infographic-project-roadmap-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Development Timeline - Gantt View</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2C2C2C',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        hand: ['Caveat', 'cursive'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Pattern for graph paper background */
+        .bg-grid-paper {
+            background-image: 
+                linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .tape-strip {
+            mask-image: url("data:image/svg+xml,%3Csvg width='200' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h200v40H0z' filter='url(%23a)'/%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.1' numOctaves='1' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='2'/%3E%3C/filter%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative bg-paper text-ink flex flex-col">
+        
+        <!-- Header Area -->
+        <div class="p-12 pb-6 bg-white shadow-sm z-10 flex justify-between items-center">
+            <div>
+                <h2 class="font-serif text-3xl">Operational Timeline</h2>
+                <p class="font-sans text-stone-500">Detailed schedule for Q1 & Q2 2024</p>
+            </div>
+            <div class="flex gap-4 text-sm font-sans font-semibold">
+                <div class="flex items-center gap-2"><div class="w-3 h-3 bg-blue-400 rounded-sm"></div> Design</div>
+                <div class="flex items-center gap-2"><div class="w-3 h-3 bg-purple-400 rounded-sm"></div> Engineering</div>
+                <div class="flex items-center gap-2"><div class="w-3 h-3 bg-orange-400 rounded-sm"></div> Marketing</div>
+            </div>
+        </div>
+
+        <!-- Gantt Chart Area -->
+        <div class="flex-1 bg-grid-paper relative p-12 overflow-hidden flex flex-col">
+            
+            <!-- Month Headers -->
+            <div class="grid grid-cols-6 gap-0 border-b border-stone-300 pb-2 mb-4 font-sans font-bold text-stone-500 uppercase text-sm">
+                <div class="pl-2">Jan</div>
+                <div class="pl-2">Feb</div>
+                <div class="pl-2">Mar</div>
+                <div class="pl-2">Apr</div>
+                <div class="pl-2">May</div>
+                <div class="pl-2">Jun</div>
+            </div>
+
+            <!-- Task Rows -->
+            <div class="space-y-6">
+                
+                <!-- Row 1: UX Research -->
+                <div class="relative h-12 flex items-center group">
+                    <div class="absolute left-0 top-0 bottom-0 w-[20%] border-r border-dashed border-stone-300 bg-white/50 flex items-center px-4">
+                        <span class="font-sans font-semibold text-sm">UX Research</span>
+                    </div>
+                    <div class="absolute left-[20%] right-0 h-full">
+                        <!-- Bar spanning Jan - Mid Feb -->
+                        <div class="absolute top-2 left-[2%] w-[22%] h-8 bg-blue-400/80 shadow-sm rounded-sm flex items-center px-3 text-white text-xs font-bold whitespace-nowrap overflow-hidden">
+                            User Interviews
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Wireframing -->
+                <div class="relative h-12 flex items-center group">
+                    <div class="absolute left-0 top-0 bottom-0 w-[20%] border-r border-dashed border-stone-300 bg-white/50 flex items-center px-4">
+                        <span class="font-sans font-semibold text-sm">Wireframing</span>
+                    </div>
+                    <div class="absolute left-[20%] right-0 h-full">
+                         <!-- Bar spanning Feb - Mar -->
+                        <div class="absolute top-2 left-[18%] w-[25%] h-8 bg-blue-400/80 shadow-sm rounded-sm flex items-center px-3 text-white text-xs font-bold whitespace-nowrap overflow-hidden">
+                            Low-fi Prototypes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Backend Setup -->
+                <div class="relative h-12 flex items-center group">
+                    <div class="absolute left-0 top-0 bottom-0 w-[20%] border-r border-dashed border-stone-300 bg-white/50 flex items-center px-4">
+                        <span class="font-sans font-semibold text-sm">Backend API</span>
+                    </div>
+                    <div class="absolute left-[20%] right-0 h-full">
+                        <!-- Bar spanning Mid Jan - Mid Apr -->
+                        <div class="absolute top-2 left-[10%] w-[55%] h-8 bg-purple-400/80 shadow-sm rounded-sm flex items-center px-3 text-white text-xs font-bold whitespace-nowrap overflow-hidden">
+                            Core API Development
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4: Frontend Dev -->
+                <div class="relative h-12 flex items-center group">
+                    <div class="absolute left-0 top-0 bottom-0 w-[20%] border-r border-dashed border-stone-300 bg-white/50 flex items-center px-4">
+                        <span class="font-sans font-semibold text-sm">Frontend Dev</span>
+                    </div>
+                    <div class="absolute left-[20%] right-0 h-full">
+                        <!-- Bar spanning Mar - Jun -->
+                        <div class="absolute top-2 left-[35%] w-[60%] h-8 bg-purple-400/80 shadow-sm rounded-sm flex items-center px-3 text-white text-xs font-bold whitespace-nowrap overflow-hidden">
+                            React Component Integration
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 5: Go-to-Market -->
+                <div class="relative h-12 flex items-center group">
+                    <div class="absolute left-0 top-0 bottom-0 w-[20%] border-r border-dashed border-stone-300 bg-white/50 flex items-center px-4">
+                        <span class="font-sans font-semibold text-sm">Go-to-Market</span>
+                    </div>
+                    <div class="absolute left-[20%] right-0 h-full">
+                         <!-- Bar spanning May - Jun -->
+                         <div class="absolute top-2 left-[66%] w-[33%] h-8 bg-orange-400/80 shadow-sm rounded-sm flex items-center px-3 text-white text-xs font-bold whitespace-nowrap overflow-hidden">
+                            Campaign Strategy
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Current Date Line -->
+            <div class="absolute top-0 bottom-0 left-[45%] w-px border-l-2 border-red-400/50 z-20 pointer-events-none">
+                <div class="bg-red-500 text-white text-[10px] font-bold px-1 py-0.5 absolute -top-1 -left-6 rounded-sm">TODAY</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

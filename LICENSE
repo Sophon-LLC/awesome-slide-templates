@@ -1,0 +1,19 @@
+Copyright (c) 2026 Sophon LLC
+
+Everything in this repository is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0), except as listed below.
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+When you reuse or adapt a deck, credit "Cue Slides" with a link to
+https://slides.heycue.io and keep the notice at the top of each HTML file.
+
+Not covered by this license:
+
+- The names "Cue" and "Cue Slides", the Cue logo, and heycue.io branding. They
+  are trademarks of Sophon LLC. The attribution above is permitted; no other
+  trademark rights are granted.
+- Templates listed in catalog/ that have no folder in templates/. The catalog
+  describes and links to them. It does not include or license their source
+  files or preview images.
+- Third-party libraries and fonts that the decks load at runtime (Tailwind CSS,
+  Google Fonts, Lucide, ApexCharts, highlight.js). Each has its own license.

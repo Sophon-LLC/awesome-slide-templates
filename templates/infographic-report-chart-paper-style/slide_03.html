@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- "Report Chart" from Cue Slides: https://slides.heycue.io/templates/infographic-report-chart-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenue Trajectory</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.49.1/dist/apexcharts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2D2D2D',
+                        accent: '#C2410C',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Source Sans 3"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex flex-col p-12">
+        
+        <header class="flex justify-between items-end mb-8 relative z-10">
+            <div>
+                <h2 class="text-4xl font-serif font-bold text-ink mb-2">Revenue Trajectory</h2>
+                <p class="text-stone-500 font-sans text-lg">Monthly financial performance analysis (2024)</p>
+            </div>
+            <div class="flex gap-4">
+                <div class="px-6 py-3 bg-white border border-stone-200 rounded-lg shadow-sm">
+                    <p class="text-xs text-stone-400 font-sans uppercase tracking-wider">Peak Revenue</p>
+                    <p class="text-xl font-bold text-ink font-serif">$580k <span class="text-xs text-stone-400 font-sans font-normal">(Dec)</span></p>
+                </div>
+                <div class="px-6 py-3 bg-white border border-stone-200 rounded-lg shadow-sm">
+                    <p class="text-xs text-stone-400 font-sans uppercase tracking-wider">Avg Growth</p>
+                    <p class="text-xl font-bold text-green-600 font-serif">+4.2%</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="flex-grow bg-white rounded-xl shadow-lg border border-stone-100 p-6 relative z-10">
+             <!-- Chart Container -->
+             <div id="revenueAreaChart" class="w-full h-full"></div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute bottom-0 right-0 w-full h-1/2 bg-gradient-to-t from-stone-100/50 to-transparent pointer-events-none"></div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                const chartElement = document.getElementById("revenueAreaChart");
+                if (typeof ApexCharts === 'undefined' || !chartElement) return;
+
+                const dataValues = [320, 340, 330, 360, 400, 420, 450, 440, 480, 510, 540, 580];
+                const labels = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+                if (!dataValues || dataValues.length === 0) return;
+
+                const options = {
+                    series: [{
+                        name: 'Monthly Revenue',
+                        data: dataValues
+                    }],
+                    chart: {
+                        type: 'area',
+                        height: '100%',
+                        fontFamily: '"Source Sans 3", sans-serif',
+                        toolbar: { show: false },
+                        zoom: { enabled: false }
+                    },
+                    colors: ['#C2410C'],
+                    fill: {
+                        type: 'gradient',
+                        gradient: {
+                            shadeIntensity: 1,
+                            opacityFrom: 0.7,
+                            opacityTo: 0.1,
+                            stops: [0, 90, 100],
+                            colorStops: [
+                                { offset: 0, color: '#fed7aa', opacity: 0.8 },
+                                { offset: 100, color: '#fff7ed', opacity: 0.1 }
+                            ]
+                        }
+                    },
+                    dataLabels: { enabled: false },
+                    stroke: {
+                        curve: 'smooth',
+                        width: 3,
+                        colors: ['#ea580c']
+                    },
+                    grid: {
+                        borderColor: '#f5f5f4',
+                        strokeDashArray: 4,
+                        xaxis: { lines: { show: false } }
+                    },
+                    xaxis: {
+                        categories: labels,
+                        axisBorder: { show: false },
+                        axisTicks: { show: false },
+                        labels: {
+                            style: { colors: '#78716c', fontSize: '14px', fontFamily: '"Source Sans 3", sans-serif' }
+                        }
+                    },
+                    yaxis: {
+                        labels: {
+                            formatter: function (value) { return "$" + value + "k"; },
+                            style: { colors: '#78716c', fontSize: '14px', fontFamily: '"Source Sans 3", sans-serif' }
+                        }
+                    },
+                    tooltip: {
+                        theme: 'light',
+                        y: { formatter: function (val) { return "$" + val + "k" } }
+                    }
+                };
+
+                const chart = new ApexCharts(chartElement, options);
+                chart.render();
+            }, 100);
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

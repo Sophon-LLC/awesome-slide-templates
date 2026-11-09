@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!-- "Country Map" from Cue Slides: https://slides.heycue.io/templates/infographic-country-map-retro-color | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Performance Map</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        retro: {
+                            base: '#F4F1EA',
+                            dark: '#262626',
+                            teal: '#2C5F56',
+                            mustard: '#E0A94F',
+                            rust: '#D1603D',
+                            sand: '#E6DDD0',
+                            paper: '#FFFFFF'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Abril Fatface"', 'cursive'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-retro-base text-retro-dark relative overflow-hidden flex">
+        
+        <!-- Sidebar Panel -->
+        <div class="w-1/3 bg-retro-paper h-full p-12 flex flex-col shadow-[4px_0_24px_rgba(0,0,0,0.05)] z-20 border-r border-retro-sand">
+            <div class="mb-10">
+                <span class="inline-block px-3 py-1 bg-retro-teal/10 text-retro-teal rounded-full text-xs font-bold uppercase tracking-wide mb-4">Territory Analysis</span>
+                <h2 class="text-5xl font-display text-retro-teal mb-4">United States</h2>
+                <p class="text-retro-dark/70 leading-relaxed">
+                    Market penetration in the US has reached maturity in coastal regions, while the Midwest shows emerging potential for rapid Q4 scaling.
+                </p>
+            </div>
+
+            <div class="space-y-6 flex-1">
+                <!-- Stat Card 1 -->
+                <div class="p-6 bg-retro-base rounded-xl border border-retro-sand">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-sm font-bold text-retro-dark/60">Total Active Users</span>
+                        <i data-lucide="users" class="w-5 h-5 text-retro-rust"></i>
+                    </div>
+                    <div class="text-3xl font-display text-retro-dark">2.4 Million</div>
+                    <div class="text-sm text-green-600 font-medium flex items-center gap-1 mt-1">
+                        <i data-lucide="trending-up" class="w-3 h-3"></i> +12.5% vs Last Year
+                    </div>
+                </div>
+
+                <!-- Stat Card 2 -->
+                <div class="p-6 bg-retro-base rounded-xl border border-retro-sand">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-sm font-bold text-retro-dark/60">Market Share</span>
+                        <i data-lucide="pie-chart" class="w-5 h-5 text-retro-mustard"></i>
+                    </div>
+                    <div class="text-3xl font-display text-retro-dark">34.8%</div>
+                    <div class="text-sm text-retro-dark/50 font-medium mt-1">
+                        Leading Competitor: 22%
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-retro-sand">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-retro-teal flex items-center justify-center text-white font-bold font-display">A</div>
+                    <div>
+                        <div class="text-sm font-bold text-retro-dark">Priority Zone</div>
+                        <div class="text-xs text-retro-dark/60">California & New York</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Area -->
+        <div class="w-2/3 h-full relative bg-[#E8E4DA] p-12 overflow-hidden">
+            <!-- Grid Background -->
+            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#2C5F56 1px, transparent 1px); background-size: 30px 30px;"></div>
+
+            <!-- Stylized SVG Map (Abstract US Shape) -->
+            <div class="w-full h-full flex items-center justify-center">
+                <svg viewBox="0 0 800 500" class="w-full h-full drop-shadow-xl">
+                    <!-- Base Landmass -->
+                    <path d="M50,100 L150,80 L250,50 L450,60 L650,40 L750,100 L720,300 L600,450 L400,420 L200,380 L50,250 Z" 
+                          fill="#FFFFFF" stroke="#D1D1D1" stroke-width="2" />
+                    
+                    <!-- Regions -->
+                    <!-- West Coast -->
+                    <circle cx="100" cy="200" r="8" fill="#D1603D" class="animate-pulse">
+                        <animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite" />
+                    </circle>
+                    <text x="120" y="205" font-family="DM Sans" font-weight="bold" font-size="14" fill="#2C5F56">West Coast Hub</text>
+                    
+                    <!-- East Coast -->
+                    <circle cx="680" cy="150" r="8" fill="#2C5F56" />
+                    <text x="580" y="155" font-family="DM Sans" font-weight="bold" font-size="14" fill="#2C5F56" text-anchor="end">East Coast HQ</text>
+
+                    <!-- Midwest -->
+                    <circle cx="450" cy="200" r="6" fill="#E0A94F" />
+                    
+                    <!-- South -->
+                    <circle cx="500" cy="350" r="6" fill="#E0A94F" />
+
+                    <!-- Connecting Lines -->
+                    <path d="M100,200 Q275,100 450,200" fill="none" stroke="#D1603D" stroke-width="2" stroke-dasharray="6 4" />
+                    <path d="M450,200 Q565,175 680,150" fill="none" stroke="#2C5F56" stroke-width="2" stroke-dasharray="6 4" />
+                    <path d="M450,200 L500,350" fill="none" stroke="#E0A94F" stroke-width="2" stroke-dasharray="6 4" />
+
+                    <!-- Floating Data Points -->
+                    <g transform="translate(150, 100)">
+                        <rect x="0" y="0" width="100" height="40" rx="4" fill="white" stroke="#E6DDD0" />
+                        <text x="10" y="25" font-family="DM Sans" font-size="12" fill="#262626">Rev: $1.2M</text>
+                    </g>
+                    
+                    <g transform="translate(600, 250)">
+                        <rect x="0" y="0" width="100" height="40" rx="4" fill="white" stroke="#E6DDD0" />
+                        <text x="10" y="25" font-family="DM Sans" font-size="12" fill="#262626">Rev: $2.8M</text>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Legend -->
+            <div class="absolute bottom-8 right-8 bg-white/90 backdrop-blur-sm p-4 rounded-lg border border-retro-sand shadow-lg">
+                <div class="text-xs font-bold text-retro-dark mb-2 uppercase tracking-wide">Map Legend</div>
+                <div class="flex items-center gap-3 mb-1">
+                    <span class="w-3 h-3 rounded-full bg-retro-rust"></span>
+                    <span class="text-xs text-retro-dark/80">High Growth</span>
+                </div>
+                <div class="flex items-center gap-3 mb-1">
+                    <span class="w-3 h-3 rounded-full bg-retro-teal"></span>
+                    <span class="text-xs text-retro-dark/80">Established</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="w-3 h-3 rounded-full bg-retro-mustard"></span>
+                    <span class="text-xs text-retro-dark/80">Developing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

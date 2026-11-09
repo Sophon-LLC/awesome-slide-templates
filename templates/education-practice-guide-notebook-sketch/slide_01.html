@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- "Practice Guide" from Cue Slides: https://slides.heycue.io/templates/education-practice-guide-notebook-sketch | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Study Practice Guide</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'paper-grid': '#e5e7eb',
+                        'pencil': '#374151',
+                        'ink-blue': '#2563eb',
+                        'highlighter-yellow': '#fef08a',
+                        'highlighter-green': '#bbf7d0',
+                        'highlighter-pink': '#fbcfe8',
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #e5e7eb 1px, transparent 1px), linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex flex-col items-center justify-center text-pencil">
+        <!-- Grid Background -->
+        <div class="absolute inset-0 bg-grid-pattern bg-[length:40px_40px] opacity-60"></div>
+        
+        <!-- Decorative Tape -->
+        <div class="absolute top-[-20px] left-[50%] transform -translate-x-1/2 w-48 h-16 bg-yellow-200/80 rotate-[-2deg] shadow-sm z-10"></div>
+
+        <!-- Main Content Container -->
+        <div class="relative z-10 flex flex-col items-center">
+            <div class="bg-white p-12 border-2 border-pencil rounded-sm shadow-[8px_8px_0px_0px_rgba(55,65,81,0.2)] transform rotate-1 max-w-4xl w-full text-center">
+                <h2 class="font-hand text-3xl text-ink-blue mb-4 tracking-wide uppercase">Education Series</h2>
+                <h1 class="font-marker text-8xl text-pencil mb-6 leading-tight">
+                    Practice <span class="relative inline-block">
+                        Guide
+                        <svg class="absolute w-full h-4 -bottom-1 left-0 text-yellow-300 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
+                            <path d="M0 5 Q 50 10 100 5" stroke="currentColor" stroke-width="12" fill="none" opacity="0.6"/>
+                        </svg>
+                    </span>
+                </h1>
+                <p class="font-hand text-3xl text-gray-600 mt-4">Unlocking Academic Potential Through Structured Learning</p>
+                
+                <div class="mt-12 flex justify-center gap-8">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="book-open" class="w-6 h-6 text-ink-blue"></i>
+                        <span class="font-hand text-xl">Study Smart</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="brain-circuit" class="w-6 h-6 text-ink-blue"></i>
+                        <span class="font-hand text-xl">Retain More</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="trophy" class="w-6 h-6 text-ink-blue"></i>
+                        <span class="font-hand text-xl">Ace Exams</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute bottom-10 left-10 transform -rotate-12">
+            <i data-lucide="pencil" class="w-16 h-16 text-pencil opacity-80"></i>
+        </div>
+        <div class="absolute top-20 right-20 transform rotate-12">
+            <svg width="60" height="60" viewBox="0 0 100 100" class="text-red-400 opacity-80">
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="4" fill="none" stroke-dasharray="80 20" />
+                <path d="M30 30 L70 70 M70 30 L30 70" stroke="currentColor" stroke-width="4" />
+            </svg>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

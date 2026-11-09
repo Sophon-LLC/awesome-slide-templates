@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- "Product Flow" from Cue Slides: https://slides.heycue.io/templates/infographic-product-flow-sketch-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Linear Journey</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                    },
+                    colors: {
+                        'paper': '#fffdf5',
+                        'ink': '#2d2d2d',
+                        'step-1': '#bfdbfe', // blue-200
+                        'step-2': '#bbf7d0', // green-200
+                        'step-3': '#fef08a', // yellow-200
+                        'step-4': '#fecaca', // red-200
+                    },
+                    boxShadow: {
+                        'sketch': '5px 5px 0px 0px #2d2d2d',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper text-ink overflow-hidden relative flex flex-col p-12 font-hand">
+        <!-- Header -->
+        <div class="flex justify-between items-start mb-16">
+            <div>
+                <h2 class="text-5xl font-marker mb-2 relative inline-block">
+                    The User Journey
+                    <svg class="absolute -bottom-2 left-0 w-full h-3" viewBox="0 0 100 10" preserveAspectRatio="none">
+                        <path d="M0 5 Q 50 10 100 5" stroke="#2d2d2d" stroke-width="3" fill="none" />
+                    </svg>
+                </h2>
+                <p class="text-2xl text-gray-600 mt-2">Sequential steps to value realization.</p>
+            </div>
+            <!-- Legend / Key -->
+            <div class="flex gap-4 border-2 border-dashed border-ink p-3 rounded-lg rotate-2 bg-white">
+                <div class="flex items-center gap-2">
+                    <div class="w-4 h-4 rounded-full bg-step-1 border border-ink"></div>
+                    <span>Input</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="w-4 h-4 rounded-full bg-step-4 border border-ink"></div>
+                    <span>Output</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flow Diagram Container -->
+        <div class="flex-1 flex items-center justify-between px-4 relative">
+            
+            <!-- Connection Line (Background) -->
+            <div class="absolute top-1/2 left-0 w-full h-1 bg-ink -z-10 transform -translate-y-1/2 border-t-2 border-dashed border-gray-400"></div>
+
+            <!-- Step 1 -->
+            <div class="w-64 bg-white border-2 border-ink rounded-lg shadow-sketch p-6 relative group hover:-translate-y-2 transition-transform duration-300">
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-step-1 w-12 h-12 rounded-full border-2 border-ink flex items-center justify-center font-marker text-xl z-10">1</div>
+                <div class="mt-6 text-center">
+                    <h3 class="text-2xl font-bold mb-2">Discovery</h3>
+                    <p class="text-lg text-gray-600 leading-tight">User lands on platform via organic search.</p>
+                </div>
+                <!-- Pin effect -->
+                <div class="absolute -top-3 left-1/2 w-3 h-3 bg-red-500 rounded-full border border-ink shadow-sm"></div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="w-12 h-12 text-ink"></i>
+
+            <!-- Step 2 -->
+            <div class="w-64 bg-white border-2 border-ink rounded-lg shadow-sketch p-6 relative group hover:-translate-y-2 transition-transform duration-300">
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-step-2 w-12 h-12 rounded-full border-2 border-ink flex items-center justify-center font-marker text-xl z-10">2</div>
+                <div class="mt-6 text-center">
+                    <h3 class="text-2xl font-bold mb-2">Onboarding</h3>
+                    <p class="text-lg text-gray-600 leading-tight">Interactive tutorial and profile setup.</p>
+                </div>
+                <div class="absolute -top-3 left-1/2 w-3 h-3 bg-red-500 rounded-full border border-ink shadow-sm"></div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="w-12 h-12 text-ink"></i>
+
+            <!-- Step 3 -->
+            <div class="w-64 bg-white border-2 border-ink rounded-lg shadow-sketch p-6 relative group hover:-translate-y-2 transition-transform duration-300">
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-step-3 w-12 h-12 rounded-full border-2 border-ink flex items-center justify-center font-marker text-xl z-10">3</div>
+                <div class="mt-6 text-center">
+                    <h3 class="text-2xl font-bold mb-2">Activation</h3>
+                    <p class="text-lg text-gray-600 leading-tight">First core action completed successfully.</p>
+                </div>
+                <div class="absolute -top-3 left-1/2 w-3 h-3 bg-red-500 rounded-full border border-ink shadow-sm"></div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="w-12 h-12 text-ink"></i>
+
+            <!-- Step 4 -->
+            <div class="w-64 bg-white border-2 border-ink rounded-lg shadow-sketch p-6 relative group hover:-translate-y-2 transition-transform duration-300">
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-step-4 w-12 h-12 rounded-full border-2 border-ink flex items-center justify-center font-marker text-xl z-10">4</div>
+                <div class="mt-6 text-center">
+                    <h3 class="text-2xl font-bold mb-2">Retention</h3>
+                    <p class="text-lg text-gray-600 leading-tight">Weekly digest email triggers return.</p>
+                </div>
+                <div class="absolute -top-3 left-1/2 w-3 h-3 bg-red-500 rounded-full border border-ink shadow-sm"></div>
+            </div>
+        </div>
+
+        <!-- Bottom Note -->
+        <div class="absolute bottom-6 left-12 flex items-center gap-2">
+            <i data-lucide="info" class="w-5 h-5"></i>
+            <span class="text-lg italic text-gray-500">Avg. time to completion: 4.5 mins</span>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

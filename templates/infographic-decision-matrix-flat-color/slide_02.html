@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- "Decision Matrix" from Cue Slides: https://slides.heycue.io/templates/infographic-decision-matrix-flat-color | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Impact/Effort Matrix</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Outfit', sans-serif; }
+        /* Flat Grid Layout */
+        .matrix-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 1rem;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 bg-white">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-12 bg-slate-50">
+        <!-- Header -->
+        <header class="flex justify-between items-end mb-8">
+            <div>
+                <h2 class="text-4xl font-bold text-slate-900 mb-2">The Impact/Effort Matrix</h2>
+                <p class="text-slate-500 text-lg">Visualizing priorities for Q4 Strategy</p>
+            </div>
+            <div class="flex items-center gap-2">
+                <span class="px-3 py-1 bg-slate-200 text-slate-700 rounded text-sm font-semibold">Evaluation Phase</span>
+            </div>
+        </header>
+
+        <!-- Main Content: The Matrix -->
+        <div class="flex-1 relative pl-12 pb-12">
+            <!-- Y Axis Label -->
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-1/2 -rotate-90 flex items-center gap-2">
+                <span class="text-slate-400 font-bold tracking-widest text-sm uppercase">Impact</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i>
+            </div>
+            
+            <!-- Matrix Container -->
+            <div class="matrix-grid w-full h-full">
+                
+                <!-- Q1: Quick Wins (High Impact, Low Effort) -->
+                <div class="bg-emerald-500 rounded-xl p-6 relative group overflow-hidden transition-all duration-300 hover:shadow-lg">
+                    <div class="absolute top-4 right-4 bg-white/20 p-2 rounded-full">
+                        <i data-lucide="zap" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Quick Wins</h3>
+                    <p class="text-emerald-100 text-sm mb-4">High Impact • Low Effort</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="check" class="w-4 h-4"></i> Website Speed Opt.
+                        </li>
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="check" class="w-4 h-4"></i> Email Automation
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Q2: Major Projects (High Impact, High Effort) -->
+                <div class="bg-blue-600 rounded-xl p-6 relative group overflow-hidden transition-all duration-300 hover:shadow-lg">
+                     <div class="absolute top-4 right-4 bg-white/20 p-2 rounded-full">
+                        <i data-lucide="star" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Major Projects</h3>
+                    <p class="text-blue-200 text-sm mb-4">High Impact • High Effort</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="target" class="w-4 h-4"></i> New Product Launch
+                        </li>
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="target" class="w-4 h-4"></i> Rebranding
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Q3: Fill Ins (Low Impact, Low Effort) -->
+                <div class="bg-amber-400 rounded-xl p-6 relative group overflow-hidden transition-all duration-300 hover:shadow-lg">
+                     <div class="absolute top-4 right-4 bg-white/20 p-2 rounded-full">
+                        <i data-lucide="coffee" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Fill-Ins</h3>
+                    <p class="text-amber-100 text-sm mb-4">Low Impact • Low Effort</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="minus" class="w-4 h-4"></i> Social Media Replies
+                        </li>
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="minus" class="w-4 h-4"></i> File Organization
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Q4: Time Wasters (Low Impact, High Effort) -->
+                <div class="bg-rose-500 rounded-xl p-6 relative group overflow-hidden transition-all duration-300 hover:shadow-lg">
+                     <div class="absolute top-4 right-4 bg-white/20 p-2 rounded-full">
+                        <i data-lucide="trash-2" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Thankless Tasks</h3>
+                    <p class="text-rose-100 text-sm mb-4">Low Impact • High Effort</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="x" class="w-4 h-4"></i> Custom Reports
+                        </li>
+                        <li class="flex items-center gap-2 text-white bg-white/10 p-2 rounded">
+                            <i data-lucide="x" class="w-4 h-4"></i> Legacy Support
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- X Axis Label -->
+            <div class="absolute bottom-0 left-12 right-0 flex justify-center items-center gap-2 pt-4">
+                <span class="text-slate-400 font-bold tracking-widest text-sm uppercase">Effort Required</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

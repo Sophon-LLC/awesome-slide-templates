@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- "Biology Experiment" from Cue Slides: https://slides.heycue.io/templates/education-biology-experiment-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biology Lab: Osmosis Investigation</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'notebook-paper': '#fdfbf7',
+                        'grid-line': '#e5e7eb',
+                        'marker-yellow': '#fef08a',
+                        'marker-green': '#bbf7d0',
+                        'marker-pink': '#fbcfe8',
+                        'ink-blue': '#1e3a8a',
+                        'pencil-gray': '#4b5563',
+                    },
+                    fontFamily: {
+                        'hand': ['"Architects Daughter"', 'cursive'],
+                        'sans': ['"Nunito"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-16 bg-notebook-paper text-pencil-gray" style="background-size: 40px 40px; background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px);">
+        
+        <!-- Decorative Tape -->
+        <div class="absolute top-0 right-32 w-16 h-32 bg-yellow-100/80 transform rotate-3 shadow-sm z-0"></div>
+        <div class="absolute top-[-10px] right-32 w-16 h-8 bg-yellow-200/50 transform -rotate-1 z-10"></div>
+
+        <div class="z-10 h-full flex flex-col justify-center items-start relative">
+            
+            <div class="bg-white/90 p-8 rounded-2xl shadow-sm border-2 border-dashed border-gray-300 transform -rotate-1 max-w-3xl">
+                <div class="inline-block px-4 py-1 bg-marker-green rounded-full mb-4 transform -rotate-2">
+                    <span class="font-hand text-xl font-bold text-green-800">Experiment #4B</span>
+                </div>
+                
+                <h1 class="font-hand text-7xl text-ink-blue mb-4 leading-tight">
+                    Investigating <br>
+                    <span class="relative inline-block">
+                        Osmosis
+                        <span class="absolute bottom-2 left-0 w-full h-4 bg-marker-yellow -z-10 rounded-sm transform -rotate-1 opacity-60"></span>
+                    </span>
+                </h1>
+                
+                <p class="font-sans text-2xl text-gray-600 font-semibold mb-6">
+                    Effects of Solute Concentration on Plant Tissue Mass
+                </p>
+
+                <div class="flex items-center gap-4 text-gray-500 font-hand text-xl">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="flask-conical" class="w-6 h-6"></i>
+                        <span>AP Biology</span>
+                    </div>
+                    <span>•</span>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="calendar" class="w-6 h-6"></i>
+                        <span>October 24, 2023</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Illustration Area -->
+            <div class="absolute right-0 bottom-10 w-[450px] h-[450px]">
+                 <!-- Custom SVG Illustration of a Beaker and Potato -->
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-md transform rotate-2">
+                    <!-- Beaker -->
+                    <path d="M60 40 L60 150 Q60 170 80 170 L120 170 Q140 170 140 150 L140 40" stroke="#4b5563" stroke-width="3" fill="rgba(255,255,255,0.8)"/>
+                    <path d="M50 40 L150 40" stroke="#4b5563" stroke-width="3" stroke-linecap="round"/>
+                    <!-- Liquid -->
+                    <path d="M65 100 L65 150 Q65 165 80 165 L120 165 Q135 165 135 150 L135 100 Q100 105 65 100" fill="#bfdbfe" opacity="0.6"/>
+                    <!-- Bubbles -->
+                    <circle cx="90" cy="120" r="3" fill="#fff" opacity="0.7"/>
+                    <circle cx="110" cy="140" r="2" fill="#fff" opacity="0.7"/>
+                    <circle cx="80" cy="150" r="4" fill="#fff" opacity="0.7"/>
+                    <!-- Potato Strip -->
+                    <rect x="90" y="70" width="20" height="80" rx="2" fill="#fde047" stroke="#d97706" stroke-width="2" transform="rotate(15 100 110)"/>
+                    <!-- Label Arrow -->
+                    <path d="M160 110 L145 120" stroke="#4b5563" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+                    <text x="165" y="110" font-family='"Architects Daughter", cursive' font-size="12" fill="#4b5563">Potato Core</text>
+                </svg>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

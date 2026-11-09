@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- "Option Comparison" from Cue Slides: https://slides.heycue.io/templates/infographic-option-comparison-pastel-soft | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Options Overview</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        pastel: {
+                            cream: '#FDFBF7',
+                            pink: '#FCE7F3',
+                            blue: '#E0F2FE',
+                            green: '#DCFCE7',
+                            purple: '#F3E8FF',
+                            text: '#334155'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col justify-center items-center bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50 text-slate-800">
+        
+        <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-purple-200 rounded-full mix-blend-multiply filter blur-[120px] opacity-40 animate-pulse"></div>
+        <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-200 rounded-full mix-blend-multiply filter blur-[120px] opacity-40"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-pink-100 rounded-full mix-blend-multiply filter blur-[100px] opacity-30"></div>
+
+        <div class="relative z-10 text-center space-y-6 max-w-4xl">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/60 backdrop-blur-sm rounded-full border border-white/50 shadow-sm mb-4">
+                <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                <span class="text-sm font-medium tracking-wide text-indigo-900 uppercase">Q4 Strategy Review</span>
+            </div>
+            
+            <h1 class="text-7xl font-bold tracking-tight text-slate-800 leading-tight">
+                Strategic Option <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-600">Comparison Analysis</span>
+            </h1>
+            
+            <p class="text-2xl text-slate-600 font-light max-w-2xl mx-auto leading-relaxed">
+                Evaluating growth pathways through a comparative lens of efficiency, scalability, and market impact.
+            </p>
+
+            <div class="flex justify-center gap-4 mt-8">
+                <div class="flex items-center gap-3 px-6 py-4 bg-white/80 rounded-2xl shadow-sm border border-white">
+                    <div class="p-2 bg-blue-100 rounded-lg text-blue-600">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Scenario A</p>
+                        <p class="font-bold text-slate-800">Market Expansion</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center justify-center w-12 h-16">
+                    <span class="text-slate-400 font-serif italic text-xl">vs</span>
+                </div>
+
+                <div class="flex items-center gap-3 px-6 py-4 bg-white/80 rounded-2xl shadow-sm border border-white">
+                    <div class="p-2 bg-pink-100 rounded-lg text-pink-600">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Scenario B</p>
+                        <p class="font-bold text-slate-800">Retention Focus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 w-full text-center">
+            <p class="text-sm text-slate-400 font-medium tracking-widest uppercase">Confidential Internal Document</p>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

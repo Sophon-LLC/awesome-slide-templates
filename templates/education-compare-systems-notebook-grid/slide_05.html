@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- "Compare Systems" from Cue Slides: https://slides.heycue.io/templates/education-compare-systems-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary & Key Takeaways</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#fdfbf7',
+                        grid: '#e2e8f0',
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        hand: ['Patrick Hand', 'cursive'],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "radial-gradient(#cbd5e1 2px, transparent 2px)",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex p-16 bg-paper text-slate-800 bg-[size:24px_24px] bg-grid-pattern">
+        
+        <!-- Left Side: Spiral Notebook visual -->
+        <div class="w-1/2 relative pr-12">
+            <div class="bg-white h-full w-full rounded-2xl shadow-xl border-l-8 border-slate-300 relative overflow-hidden flex flex-col">
+                <!-- Spiral binding holes -->
+                <div class="absolute left-1 top-0 bottom-0 w-8 flex flex-col justify-evenly py-4 z-20">
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                    <div class="w-4 h-4 rounded-full bg-slate-800 shadow-inner"></div>
+                </div>
+
+                <!-- Page content -->
+                <div class="pl-12 pr-8 py-10 h-full flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-8 text-indigo-900 border-b-2 border-indigo-100 pb-2">Class Summary</h2>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-800">Start Simple</h4>
+                                <p class="text-slate-600">Don't use microservices for a simple CRUD app. Monolith first.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-800">Assess Organizational Scale</h4>
+                                <p class="text-slate-600">Microservices solve <em>people</em> and <em>scale</em> problems, not code problems.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-800">Automate Everything</h4>
+                                <p class="text-slate-600">Distributed systems require robust DevOps and CI/CD pipelines.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Action Plan Sticky Notes -->
+        <div class="w-1/2 relative pl-8 flex flex-col justify-center gap-8">
+            
+            <h3 class="font-hand text-4xl text-slate-500 mb-2 rotate-1 text-center">Homework / Next Steps</h3>
+
+            <div class="bg-yellow-200 p-6 shadow-md w-full max-w-md mx-auto transform -rotate-2 relative">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-32 h-8 bg-white/40 rotate-1"></div>
+                <h4 class="font-hand text-2xl font-bold mb-2 text-yellow-900">Review 12-Factor App</h4>
+                <p class="font-hand text-xl text-yellow-800">Read up on the 12-factor methodology for building modern SaaS apps.</p>
+            </div>
+
+            <div class="bg-blue-200 p-6 shadow-md w-full max-w-md mx-auto transform rotate-2 relative">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-32 h-8 bg-white/40 -rotate-1"></div>
+                <h4 class="font-hand text-2xl font-bold mb-2 text-blue-900">Sketch a System</h4>
+                <p class="font-hand text-xl text-blue-800">Take an e-commerce site and break it down into potential services.</p>
+            </div>
+
+            <div class="bg-pink-200 p-6 shadow-md w-full max-w-md mx-auto transform -rotate-1 relative">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-32 h-8 bg-white/40 rotate-2"></div>
+                <h4 class="font-hand text-2xl font-bold mb-2 text-pink-900">Quiz Next Week!</h4>
+                <p class="font-hand text-xl text-pink-800">Topic: Docker & Containerization basics.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

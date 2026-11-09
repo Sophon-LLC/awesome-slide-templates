@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- "Design Diagram" from Cue Slides: https://slides.heycue.io/templates/infographic-design-diagram-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Design Process Framework</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: {
+                            bg: '#F9F7F2',
+                            card: '#FFFFFF',
+                            text: '#2D2A26',
+                            muted: '#8A8883',
+                            accent: '#E65F5C',
+                            blue: '#4A90E2',
+                            yellow: '#F5A623',
+                            green: '#7ED321'
+                        }
+                    },
+                    boxShadow: {
+                        'paper-sm': '0 2px 4px rgba(0,0,0,0.02), 0 1px 2px rgba(0,0,0,0.03)',
+                        'paper-md': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+                        'paper-lg': '0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025)',
+                        'paper-float': '0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)',
+                        'inner-light': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.02)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col items-center justify-center bg-paper-bg text-paper-text" style="background-image: radial-gradient(#D1D5DB 1px, transparent 1px); background-size: 32px 32px;">
+        
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[rgba(249,247,242,0.8)] pointer-events-none"></div>
+
+        <div class="relative w-full max-w-5xl z-10">
+            <div class="absolute -top-12 -left-12 w-32 h-32 bg-paper-blue opacity-20 rounded-full blur-2xl"></div>
+            <div class="absolute -bottom-12 -right-12 w-48 h-48 bg-paper-accent opacity-20 rounded-full blur-3xl"></div>
+
+            <div class="relative bg-paper-card p-16 rounded-2xl shadow-paper-float border border-white/50 transform -rotate-1">
+                <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 w-32 h-1.5 bg-paper-accent/30 rounded-full"></div>
+                
+                <div class="flex flex-col items-center text-center space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-paper-bg border border-gray-200 shadow-sm">
+                        <i data-lucide="layers" class="w-4 h-4 text-paper-muted"></i>
+                        <span class="text-sm font-semibold tracking-wide text-paper-muted uppercase">Framework 2.0</span>
+                    </div>
+
+                    <h1 class="text-7xl font-bold tracking-tight text-paper-text leading-tight">
+                        The Design <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-paper-accent to-paper-yellow">Ecosystem</span>
+                    </h1>
+
+                    <p class="text-xl text-paper-muted max-w-2xl leading-relaxed">
+                        A holistic approach to visual hierarchy, user experience, and iterative prototyping in modern interface design.
+                    </p>
+
+                    <div class="flex items-center gap-8 mt-8 pt-8 border-t border-gray-100 w-full justify-center">
+                        <div class="flex flex-col items-center">
+                            <span class="text-2xl font-bold text-paper-text">04</span>
+                            <span class="text-xs font-medium text-paper-muted uppercase tracking-wider">Phases</span>
+                        </div>
+                        <div class="h-8 w-px bg-gray-200"></div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-2xl font-bold text-paper-text">12</span>
+                            <span class="text-xs font-medium text-paper-muted uppercase tracking-wider">Modules</span>
+                        </div>
+                        <div class="h-8 w-px bg-gray-200"></div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-2xl font-bold text-paper-text">∞</span>
+                            <span class="text-xs font-medium text-paper-muted uppercase tracking-wider">Iterations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute top-0 left-0 w-full h-full bg-paper-card rounded-2xl shadow-sm border border-gray-100 transform rotate-2 -z-10 origin-bottom-right"></div>
+            <div class="absolute top-0 left-0 w-full h-full bg-gray-50 rounded-2xl shadow-sm border border-gray-100 transform -rotate-2 -z-20 origin-bottom-left"></div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

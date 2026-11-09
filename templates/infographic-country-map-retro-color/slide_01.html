@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- "Country Map" from Cue Slides: https://slides.heycue.io/templates/infographic-country-map-retro-color | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Market Expansion Strategy</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        retro: {
+                            base: '#F4F1EA',
+                            dark: '#262626',
+                            teal: '#2C5F56',
+                            mustard: '#E0A94F',
+                            rust: '#D1603D',
+                            sand: '#E6DDD0'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Abril Fatface"', 'cursive'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-retro-base text-retro-dark relative overflow-hidden flex flex-col justify-between p-16">
+        
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-retro-mustard rounded-full opacity-10 -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-retro-teal rounded-full opacity-10 translate-y-1/2 -translate-x-1/2 blur-3xl"></div>
+
+        <!-- Header -->
+        <header class="z-10 relative">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="h-1 w-20 bg-retro-rust"></div>
+                <span class="text-retro-rust font-bold tracking-widest uppercase text-sm">2024 Strategy Report</span>
+            </div>
+            <h1 class="text-7xl font-display text-retro-teal leading-tight">
+                Global Market <br>
+                <span class="text-retro-mustard">Expansion</span> Roadmap
+            </h1>
+            <p class="mt-6 text-xl text-retro-dark/80 max-w-lg leading-relaxed font-sans">
+                An in-depth analysis of regional performance, demographic shifts, and strategic opportunities across key territories.
+            </p>
+        </header>
+
+        <!-- Main Visual: Abstract Globe/Map Concept -->
+        <div class="absolute right-16 top-1/2 -translate-y-1/2 w-[500px] h-[500px] z-0">
+            <svg viewBox="0 0 500 500" class="w-full h-full animate-spin-slow" style="animation-duration: 60s;">
+                <circle cx="250" cy="250" r="240" stroke="#E6DDD0" stroke-width="2" fill="none" stroke-dasharray="10 10"/>
+                <circle cx="250" cy="250" r="180" stroke="#E6DDD0" stroke-width="40" fill="none" opacity="0.5"/>
+                <circle cx="250" cy="250" r="100" fill="#2C5F56" opacity="0.1"/>
+                
+                <!-- Stylized Landmasses (Abstract) -->
+                <path d="M150,200 Q200,100 300,150 T400,250 T300,350 T150,300 Z" fill="#E0A94F" opacity="0.8" />
+                <path d="M250,150 Q300,100 350,150 T400,200 Z" fill="#D1603D" opacity="0.8" />
+                
+                <!-- Connection Lines -->
+                <line x1="200" y1="220" x2="350" y2="180" stroke="#2C5F56" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="200" cy="220" r="6" fill="#2C5F56"/>
+                <circle cx="350" cy="180" r="6" fill="#2C5F56"/>
+            </svg>
+        </div>
+
+        <!-- Footer Info -->
+        <div class="flex justify-between items-end z-10 font-sans">
+            <div class="flex gap-12">
+                <div>
+                    <span class="block text-sm text-retro-dark/60 font-bold uppercase tracking-wide">Focus Regions</span>
+                    <span class="block text-2xl font-display text-retro-teal mt-1">North America & EMEA</span>
+                </div>
+                <div>
+                    <span class="block text-sm text-retro-dark/60 font-bold uppercase tracking-wide">Projected Growth</span>
+                    <span class="block text-2xl font-display text-retro-rust mt-1">+24.5% YoY</span>
+                </div>
+            </div>
+            <div class="text-right">
+                <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-retro-sand">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    <span class="text-sm font-medium">Live Data Sync</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

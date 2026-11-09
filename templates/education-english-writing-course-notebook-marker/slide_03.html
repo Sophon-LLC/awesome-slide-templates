@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!-- "English Writing Course" from Cue Slides: https://slides.heycue.io/templates/education-english-writing-course-notebook-marker | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Writing Process</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'hand': ['Kalam', 'cursive'],
+                        'sans': ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        'paper': '#fdfbf7',
+                        'ink': '#2d3748',
+                        'marker-yellow': '#fef08a',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <style>
+        .paper-texture {
+            background-color: #fdfbf7;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .drawn-border {
+            border: 3px solid #4a5568;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+        }
+        .arrow-path {
+            stroke-dasharray: 8;
+            animation: dash 30s linear infinite;
+        }
+        @keyframes dash {
+            to {
+                stroke-dashoffset: 1000;
+            }
+        }
+    </style>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col paper-texture p-16">
+        
+        <header class="mb-16 text-center">
+            <h2 class="text-5xl font-hand font-bold text-neutral-800">
+                The Writing Lifecycle
+            </h2>
+            <p class="text-xl font-sans text-neutral-500 mt-2">The iterative path to perfection</p>
+        </header>
+
+        <div class="flex-1 flex items-center justify-between relative px-8">
+            
+            <!-- SVG Connecting Line -->
+            <svg class="absolute top-1/2 left-0 w-full h-24 -translate-y-1/2 z-0 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 150 50 C 300 50, 400 50, 500 50 S 700 50, 800 50 S 1000 50, 1100 50" 
+                      stroke="#cbd5e0" stroke-width="4" fill="none" class="arrow-path" stroke-linecap="round"/>
+            </svg>
+
+            <!-- Step 1 -->
+            <div class="relative z-10 w-64">
+                <div class="bg-white p-6 drawn-border shadow-lg text-center transform -rotate-2">
+                    <div class="w-16 h-16 bg-marker-yellow rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-neutral-800">
+                        <i data-lucide="lightbulb" class="w-8 h-8 text-neutral-800"></i>
+                    </div>
+                    <h3 class="font-hand font-bold text-2xl text-neutral-800">Brainstorm</h3>
+                    <p class="font-sans text-neutral-600 mt-2 text-sm">Mind mapping, outlining, and gathering core ideas.</p>
+                </div>
+            </div>
+
+            <!-- Arrow Icon -->
+            <div class="z-10 bg-white rounded-full p-2 border-2 border-neutral-200">
+                <i data-lucide="arrow-right" class="w-6 h-6 text-neutral-400"></i>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative z-10 w-64">
+                <div class="bg-white p-6 drawn-border shadow-lg text-center transform rotate-1">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-neutral-800">
+                        <i data-lucide="pen-tool" class="w-8 h-8 text-neutral-800"></i>
+                    </div>
+                    <h3 class="font-hand font-bold text-2xl text-neutral-800">Draft</h3>
+                    <p class="font-sans text-neutral-600 mt-2 text-sm">Getting words on paper without worrying about perfection.</p>
+                </div>
+            </div>
+
+            <!-- Arrow Icon -->
+            <div class="z-10 bg-white rounded-full p-2 border-2 border-neutral-200">
+                <i data-lucide="arrow-right" class="w-6 h-6 text-neutral-400"></i>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative z-10 w-64">
+                <div class="bg-white p-6 drawn-border shadow-lg text-center transform -rotate-1">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-neutral-800">
+                        <i data-lucide="search" class="w-8 h-8 text-neutral-800"></i>
+                    </div>
+                    <h3 class="font-hand font-bold text-2xl text-neutral-800">Revise</h3>
+                    <p class="font-sans text-neutral-600 mt-2 text-sm">Refining flow, clarity, and checking grammar.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-8 text-center">
+            <div class="inline-block bg-neutral-800 text-white px-6 py-2 rounded-full font-hand text-lg transform rotate-1 shadow-md">
+                <i data-lucide="repeat" class="w-4 h-4 inline mr-2"></i> Repeat as needed!
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

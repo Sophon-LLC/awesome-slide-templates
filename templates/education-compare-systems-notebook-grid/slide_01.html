@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- "Compare Systems" from Cue Slides: https://slides.heycue.io/templates/education-compare-systems-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Systems Comparison: Monolith vs. Microservices</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#fdfbf7',
+                        grid: '#e2e8f0',
+                        pencil: '#475569',
+                        ink: '#1e293b',
+                        'marker-yellow': '#fef08a',
+                        'marker-blue': '#bfdbfe',
+                        'marker-pink': '#fbcfe8',
+                        'tape': 'rgba(255, 255, 255, 0.4)'
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        hand: ['Patrick Hand', 'cursive'],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "radial-gradient(#cbd5e1 2px, transparent 2px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .paper-shadow { box-shadow: 2px 3px 5px rgba(0,0,0,0.1); }
+        .tape-strip {
+            position: absolute;
+            height: 30px;
+            width: 100px;
+            background-color: rgba(255, 255, 255, 0.6);
+            border-left: 1px dashed rgba(0,0,0,0.1);
+            border-right: 1px dashed rgba(0,0,0,0.1);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            transform: rotate(-2deg);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col bg-paper text-ink bg-[size:24px_24px] bg-grid-pattern">
+        
+        <div class="absolute top-0 left-0 w-full h-4 bg-red-400/80 z-20"></div>
+
+        <div class="flex-1 flex flex-col justify-center items-center relative z-10 p-16">
+            
+            <div class="relative bg-white p-12 rounded-lg shadow-lg rotate-1 max-w-4xl border border-gray-200">
+                <div class="tape-strip -top-4 left-1/2 -translate-x-1/2 w-32 h-8 bg-yellow-100/80 rotate-2"></div>
+                
+                <div class="text-center space-y-6">
+                    <span class="inline-block px-4 py-1 bg-marker-blue rounded-full text-blue-800 font-hand text-xl font-bold tracking-wide transform -rotate-2">
+                        CS 402: Systems Design
+                    </span>
+                    
+                    <h1 class="text-6xl font-extrabold text-slate-800 tracking-tight leading-tight">
+                        <span class="bg-marker-yellow px-2 decoration-clone box-decoration-clone">Monolithic</span> 
+                        <span class="text-gray-400 font-hand text-5xl px-2">vs.</span> 
+                        <span class="bg-marker-pink px-2 decoration-clone box-decoration-clone">Microservices</span>
+                    </h1>
+                    
+                    <p class="text-2xl text-slate-600 font-medium max-w-2xl mx-auto">
+                        A comparative analysis of architectural patterns, scalability, and complexity.
+                    </p>
+
+                    <div class="flex justify-center gap-8 mt-8">
+                        <div class="flex flex-col items-center gap-2">
+                            <div class="w-16 h-16 bg-slate-100 rounded-lg border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-400">
+                                <i data-lucide="box" class="w-8 h-8"></i>
+                            </div>
+                            <span class="font-hand text-slate-500">Unified</span>
+                        </div>
+                        <div class="h-16 w-px bg-slate-300 rotate-12"></div>
+                        <div class="flex flex-col items-center gap-2">
+                            <div class="w-16 h-16 bg-slate-100 rounded-lg border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-400">
+                                <i data-lucide="boxes" class="w-8 h-8"></i>
+                            </div>
+                            <span class="font-hand text-slate-500">Distributed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute bottom-12 right-12 transform rotate-3">
+                <div class="bg-yellow-100 p-4 shadow-md rounded-sm w-48 font-hand text-lg text-yellow-900 leading-snug">
+                    <p>Notes:</p>
+                    <ul class="list-disc pl-4 space-y-1">
+                        <li>Scalability?</li>
+                        <li>Deployment?</li>
+                        <li>Complexity?</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

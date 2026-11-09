@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- "Compare Systems" from Cue Slides: https://slides.heycue.io/templates/education-compare-systems-notebook-grid | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Concepts: The Architecture Breakdown</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#fdfbf7',
+                        grid: '#e2e8f0',
+                        pencil: '#475569',
+                        ink: '#1e293b',
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        hand: ['Patrick Hand', 'cursive'],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "radial-gradient(#cbd5e1 2px, transparent 2px)",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col p-12 bg-paper text-ink bg-[size:24px_24px] bg-grid-pattern">
+        
+        <header class="flex items-center gap-4 mb-12">
+            <div class="bg-indigo-600 text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl shadow-md">1</div>
+            <h2 class="text-4xl font-extrabold text-slate-800 tracking-tight">Core Concepts Defined</h2>
+            <div class="flex-grow border-b-2 border-dashed border-slate-300 ml-4 relative top-1"></div>
+        </header>
+
+        <div class="flex gap-12 h-full items-stretch pb-8">
+            
+            <div class="flex-1 bg-white p-8 rounded-xl shadow-[2px_4px_8px_rgba(0,0,0,0.05)] border border-slate-100 relative transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-blue-200/50 rotate-1"></div>
+                <div class="flex items-center gap-3 mb-6">
+                    <i data-lucide="server" class="w-8 h-8 text-indigo-500"></i>
+                    <h3 class="text-2xl font-bold text-slate-800">Monolithic</h3>
+                </div>
+                <div class="h-40 bg-slate-50 rounded-lg border-2 border-dashed border-slate-200 flex items-center justify-center mb-6">
+                    <div class="w-32 h-32 bg-indigo-100 rounded flex flex-col items-center justify-center gap-1 border border-indigo-200">
+                        <div class="w-24 h-4 bg-indigo-300 rounded-sm"></div>
+                        <div class="w-24 h-4 bg-indigo-300 rounded-sm"></div>
+                        <div class="w-24 h-4 bg-indigo-300 rounded-sm"></div>
+                        <div class="w-24 h-4 bg-indigo-300 rounded-sm"></div>
+                        <span class="text-xs font-bold text-indigo-800 mt-1">Single Unit</span>
+                    </div>
+                </div>
+                <ul class="space-y-3 font-hand text-xl text-slate-600">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>All code in one codebase.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>Single deployment unit.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>Shared database.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex items-center justify-center">
+                <div class="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg z-10 border-4 border-white">
+                    VS
+                </div>
+            </div>
+
+            <div class="flex-1 bg-white p-8 rounded-xl shadow-[2px_4px_8px_rgba(0,0,0,0.05)] border border-slate-100 relative transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-pink-200/50 -rotate-1"></div>
+                <div class="flex items-center gap-3 mb-6">
+                    <i data-lucide="network" class="w-8 h-8 text-pink-500"></i>
+                    <h3 class="text-2xl font-bold text-slate-800">Microservices</h3>
+                </div>
+                <div class="h-40 bg-slate-50 rounded-lg border-2 border-dashed border-slate-200 flex items-center justify-center gap-2 mb-6 p-4">
+                    <div class="w-12 h-12 bg-pink-100 rounded border border-pink-200 flex items-center justify-center text-xs text-pink-700 font-bold">User</div>
+                    <div class="w-8 h-0.5 bg-slate-300"></div>
+                    <div class="w-12 h-12 bg-pink-100 rounded border border-pink-200 flex items-center justify-center text-xs text-pink-700 font-bold">Cart</div>
+                    <div class="w-8 h-0.5 bg-slate-300"></div>
+                    <div class="w-12 h-12 bg-pink-100 rounded border border-pink-200 flex items-center justify-center text-xs text-pink-700 font-bold">Pay</div>
+                </div>
+                <ul class="space-y-3 font-hand text-xl text-slate-600">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>Loosely coupled services.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>Independently deployable.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-5 h-5 text-green-500 mt-1"></i>
+                        <span>Decentralized data.</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

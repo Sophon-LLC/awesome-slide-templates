@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- "Design Diagram" from Cue Slides: https://slides.heycue.io/templates/infographic-design-diagram-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Thinking Process Flow</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: {
+                            bg: '#F9F7F2',
+                            card: '#FFFFFF',
+                            text: '#2D2A26',
+                            muted: '#8A8883',
+                            accent: '#E65F5C',
+                            blue: '#4A90E2',
+                            yellow: '#F5A623',
+                            green: '#7ED321'
+                        }
+                    },
+                    boxShadow: {
+                        'paper-float': '0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col bg-paper-bg text-paper-text p-16">
+        
+        <header class="mb-12 flex justify-between items-end relative z-10">
+            <div>
+                <span class="text-paper-accent font-bold tracking-widest uppercase text-sm mb-2 block">Workflow</span>
+                <h2 class="text-5xl font-bold text-paper-text">Process Architecture</h2>
+            </div>
+            <p class="text-paper-muted max-w-md text-right leading-snug">
+                A linear progression from abstract concepts to tangible, user-tested solutions.
+            </p>
+        </header>
+
+        <div class="flex-1 flex items-center justify-between gap-6 relative z-10">
+            
+            <svg class="absolute top-1/2 left-0 w-full h-12 -translate-y-1/2 -z-10" preserveAspectRatio="none">
+                <path d="M100,24 C300,24 300,24 500,24 C700,24 700,24 900,24 C1100,24 1100,24 1200,24" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-dasharray="8 8" />
+            </svg>
+
+            <div class="flex-1 h-80 bg-paper-card rounded-xl shadow-paper-float border border-white/60 p-6 flex flex-col group hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mb-6 text-paper-blue">
+                    <i data-lucide="search" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-paper-text">1. Research</h3>
+                <p class="text-paper-muted text-sm leading-relaxed mb-4 flex-grow">
+                    Gather qualitative data through user interviews and competitive analysis to identify core needs.
+                </p>
+                <div class="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-paper-blue w-full"></div>
+                </div>
+            </div>
+
+            <div class="w-8 flex justify-center">
+                <i data-lucide="arrow-right" class="w-6 h-6 text-gray-300"></i>
+            </div>
+
+            <div class="flex-1 h-80 bg-paper-card rounded-xl shadow-paper-float border border-white/60 p-6 flex flex-col group hover:-translate-y-2 transition-transform duration-300 delay-75">
+                <div class="w-12 h-12 bg-yellow-50 rounded-full flex items-center justify-center mb-6 text-paper-yellow">
+                    <i data-lucide="lightbulb" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-paper-text">2. Ideate</h3>
+                <p class="text-paper-muted text-sm leading-relaxed mb-4 flex-grow">
+                    Brainstorm diverse solutions. Prioritize ideas based on feasibility and potential impact.
+                </p>
+                <div class="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-paper-yellow w-3/4"></div>
+                </div>
+            </div>
+
+            <div class="w-8 flex justify-center">
+                <i data-lucide="arrow-right" class="w-6 h-6 text-gray-300"></i>
+            </div>
+
+            <div class="flex-1 h-80 bg-paper-card rounded-xl shadow-paper-float border border-white/60 p-6 flex flex-col group hover:-translate-y-2 transition-transform duration-300 delay-150">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mb-6 text-paper-accent">
+                    <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-paper-text">3. Prototype</h3>
+                <p class="text-paper-muted text-sm leading-relaxed mb-4 flex-grow">
+                    Build low-fidelity wireframes and high-fidelity mockups to visualize the solution.
+                </p>
+                <div class="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-paper-accent w-1/2"></div>
+                </div>
+            </div>
+
+            <div class="w-8 flex justify-center">
+                <i data-lucide="arrow-right" class="w-6 h-6 text-gray-300"></i>
+            </div>
+
+            <div class="flex-1 h-80 bg-paper-card rounded-xl shadow-paper-float border border-white/60 p-6 flex flex-col group hover:-translate-y-2 transition-transform duration-300 delay-200">
+                <div class="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center mb-6 text-paper-green">
+                    <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-paper-text">4. Validate</h3>
+                <p class="text-paper-muted text-sm leading-relaxed mb-4 flex-grow">
+                    Conduct usability testing sessions to refine the interface and remove friction points.
+                </p>
+                <div class="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-paper-green w-1/4"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-gray-100 rounded-full blur-3xl opacity-50 -z-20 translate-x-1/2 translate-y-1/2"></div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            } else {
+                console.error("Lucide library not loaded.");
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- "Practice Guide" from Cue Slides: https://slides.heycue.io/templates/education-practice-guide-notebook-marker | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forgetting Curve Concept</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#fdfbf7',
+                        ink: '#2d3748',
+                        highlight: { yellow: '#fef08a', pink: '#fbcfe8', blue: '#bae6fd', green: '#bbf7d0' }
+                    },
+                    fontFamily: {
+                        hand: ['"Patrick Hand"', 'cursive'],
+                        body: ['"Nunito"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'lined-paper': 'repeating-linear-gradient(transparent, transparent 39px, #cbd5e1 39px, #cbd5e1 40px)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .tape-strip {
+            height: 12px;
+            width: 80px;
+            background-color: rgba(254, 240, 138, 0.6);
+            position: absolute;
+            top: -6px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            z-index: 20;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .note-card {
+            box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.2s ease;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 bg-gray-100 flex justify-center items-center min-h-screen">
+    <section class="w-[1280px] h-[720px] bg-paper overflow-hidden relative flex flex-col p-12 text-ink">
+        <!-- Lined Background -->
+        <div class="absolute inset-0 bg-lined-paper opacity-30 pointer-events-none"></div>
+        <div class="absolute left-16 top-0 bottom-0 w-0.5 bg-red-300 opacity-50 z-0"></div>
+
+        <!-- Header -->
+        <div class="relative z-10 ml-12 mb-10 flex items-center justify-between">
+            <div>
+                <h2 class="text-5xl font-hand font-bold text-ink">Why We Forget?</h2>
+                <p class="text-xl font-body text-gray-500 mt-2">Understanding the Ebbinghaus Forgetting Curve</p>
+            </div>
+            <div class="transform rotate-3 bg-white p-3 shadow-md rounded-lg border border-gray-200">
+                <span class="font-hand text-2xl text-red-500 font-bold">Key Concept!</span>
+            </div>
+        </div>
+
+        <!-- Content Split -->
+        <div class="relative z-10 grid grid-cols-12 gap-12 h-full ml-12">
+            
+            <!-- Left: Sticky Notes Explanation -->
+            <div class="col-span-5 flex flex-col gap-8 justify-center">
+                <!-- Note 1 -->
+                <div class="relative bg-highlight-yellow p-6 rounded-sm shadow-md transform -rotate-1 note-card">
+                    <div class="tape-strip bg-yellow-400/30"></div>
+                    <h3 class="font-hand text-2xl font-bold mb-2">The Drop-off</h3>
+                    <p class="font-body leading-relaxed">Without review, you lose <span class="font-bold">50-80%</span> of new information within 24 hours. It's not your fault; it's biology.</p>
+                </div>
+                
+                <!-- Note 2 -->
+                <div class="relative bg-highlight-blue p-6 rounded-sm shadow-md transform rotate-1 note-card mt-4">
+                    <div class="tape-strip bg-blue-400/30"></div>
+                    <h3 class="font-hand text-2xl font-bold mb-2">The Fix</h3>
+                    <p class="font-body leading-relaxed">Reviewing material at specific intervals "resets" the forgetting curve, making the memory stronger each time.</p>
+                </div>
+            </div>
+
+            <!-- Right: Visual Diagram (SVG) -->
+            <div class="col-span-7 flex items-center justify-center relative">
+                <div class="bg-white p-6 rounded-xl shadow-[4px_4px_0px_rgba(0,0,0,0.1)] border border-gray-200 w-full h-[400px]">
+                    <div class="absolute -top-3 -right-3 bg-red-400 text-white font-hand font-bold px-4 py-1 rounded-full shadow-md transform rotate-12 z-20">
+                        Memory Retention
+                    </div>
+                    
+                    <!-- Custom SVG Chart representing Forgetting Curve -->
+                    <svg viewBox="0 0 600 350" class="w-full h-full">
+                        <!-- Axes -->
+                        <line x1="50" y1="300" x2="550" y2="300" stroke="#94a3b8" stroke-width="2" />
+                        <line x1="50" y1="300" x2="50" y2="50" stroke="#94a3b8" stroke-width="2" />
+                        
+                        <!-- Labels -->
+                        <text x="50" y="330" font-family="Nunito" font-size="14" fill="#64748b">Immediate</text>
+                        <text x="200" y="330" font-family="Nunito" font-size="14" fill="#64748b">1 Day</text>
+                        <text x="350" y="330" font-family="Nunito" font-size="14" fill="#64748b">3 Days</text>
+                        <text x="500" y="330" font-family="Nunito" font-size="14" fill="#64748b">1 Week</text>
+                        
+                        <text x="10" y="50" font-family="Nunito" font-size="14" fill="#64748b" transform="rotate(-90 15,50)">Retention %</text>
+
+                        <!-- Curve 1: The Forgetting Curve (Red) -->
+                        <path d="M50,50 Q150,250 550,290" fill="none" stroke="#f87171" stroke-width="3" stroke-dasharray="8,4" />
+                        <text x="450" y="270" font-family="Patrick Hand" font-size="18" fill="#f87171">No Review</text>
+
+                        <!-- Curve 2: Review Effect (Green) -->
+                        <path d="M50,50 Q100,60 200,150" fill="none" stroke="#4ade80" stroke-width="3" />
+                        <circle cx="200" cy="150" r="6" fill="#4ade80" />
+                        
+                        <!-- Review Boost -->
+                        <path d="M200,150 L200,60" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="4,4" />
+                        <path d="M200,60 Q300,80 350,120" fill="none" stroke="#4ade80" stroke-width="3" />
+                        <circle cx="350" cy="120" r="6" fill="#4ade80" />
+                        
+                        <path d="M350,120 L350,60" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="4,4" />
+                        <path d="M350,60 Q450,70 550,90" fill="none" stroke="#4ade80" stroke-width="3" />
+                        
+                        <text x="400" y="50" font-family="Patrick Hand" font-size="20" fill="#15803d" font-weight="bold">With Review!</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof lucide !== "undefined") {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

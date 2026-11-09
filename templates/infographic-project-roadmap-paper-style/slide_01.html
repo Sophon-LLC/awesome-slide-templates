@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- "Project Roadmap" from Cue Slides: https://slides.heycue.io/templates/infographic-project-roadmap-paper-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Project Alpha Roadmap - Strategic Overview</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F1',
+                        ink: '#2C2C2C',
+                        'tape-yellow': 'rgba(255, 241, 131, 0.8)',
+                        'highlight-blue': '#D6E4FF',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        hand: ['Caveat', 'cursive'],
+                    },
+                    boxShadow: {
+                        'paper': '2px 4px 12px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0,0,0,0.05)',
+                        'float': '8px 16px 24px rgba(0, 0, 0, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="m-0 p-0 bg-gray-100">
+    <section class="w-[1280px] h-[720px] overflow-hidden relative flex flex-col justify-center items-center bg-paper text-ink">
+        
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none" style="background-image: radial-gradient(#2C2C2C 1px, transparent 1px); background-size: 24px 24px;"></div>
+        
+        <!-- Abstract Shapes -->
+        <div class="absolute top-[-100px] right-[-100px] w-[400px] h-[400px] rounded-full bg-orange-100 mix-blend-multiply filter blur-3xl opacity-60"></div>
+        <div class="absolute bottom-[-50px] left-[-50px] w-[300px] h-[300px] rounded-full bg-blue-100 mix-blend-multiply filter blur-3xl opacity-60"></div>
+
+        <!-- Main Content Card -->
+        <div class="relative z-10 bg-white p-20 max-w-4xl w-full shadow-float transform -rotate-1 border border-stone-100">
+            <!-- Washi Tape Effect -->
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-32 h-8 bg-tape-yellow rotate-2 shadow-sm opacity-90"></div>
+
+            <div class="text-center space-y-8">
+                <div class="inline-block px-4 py-1 border-2 border-ink rounded-full mb-4">
+                    <span class="font-sans text-xs font-bold uppercase tracking-widest text-ink">Confidential // Internal</span>
+                </div>
+                
+                <h1 class="font-serif text-8xl leading-tight text-ink mb-2">
+                    Project <span class="italic text-stone-500">Alpha</span>
+                </h1>
+                
+                <div class="w-24 h-1 bg-ink mx-auto rounded-full"></div>
+
+                <h2 class="font-sans text-2xl font-light text-stone-600 tracking-wide">
+                    Strategic Roadmap & Execution Plan
+                </h2>
+
+                <p class="font-hand text-3xl text-stone-500 rotate-[-2deg] mt-8 block">
+                    Target Launch: Q4 2024
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="absolute bottom-12 w-full px-16 flex justify-between items-center z-20">
+            <div class="flex items-center gap-2 text-stone-400">
+                <i data-lucide="layout-template" class="w-4 h-4"></i>
+                <span class="text-xs font-sans uppercase tracking-widest">Roadmap Series</span>
+            </div>
+            <div class="text-xs font-sans text-stone-400">01 / 05</div>
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>

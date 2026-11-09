@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- "Product Flow" from Cue Slides: https://slides.heycue.io/templates/infographic-product-flow-sketch-style | (c) 2026 Sophon LLC | CC BY 4.0: keep this notice and credit "Cue Slides" with a link when you reuse it. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Loop System</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'hand': ['"Patrick Hand"', 'cursive'],
+                    },
+                    colors: {
+                        'paper': '#fffdf5',
+                        'ink': '#2d2d2d',
+                        'card-bg': '#ffffff',
+                    },
+                    boxShadow: {
+                        'sketch': '4px 4px 0px 0px #2d2d2d',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="m-0 p-0">
+    <section class="w-[1280px] h-[720px] bg-paper text-ink overflow-hidden relative p-12 font-hand grid grid-cols-12 gap-8">
+        
+        <!-- Left Column: Context -->
+        <div class="col-span-4 flex flex-col justify-center border-r-2 border-dashed border-ink pr-8">
+            <div class="bg-yellow-100 p-6 -rotate-1 shadow-sketch border-2 border-ink mb-8">
+                <h2 class="text-4xl font-marker mb-4">Continuous Feedback</h2>
+                <p class="text-2xl leading-relaxed">
+                    Data isn't static. Our system learns from every interaction, refining the model in real-time.
+                </p>
+            </div>
+            
+            <ul class="space-y-6 text-xl pl-4">
+                <li class="flex items-center gap-4">
+                    <div class="w-8 h-8 rounded-full border-2 border-ink flex items-center justify-center bg-blue-200">A</div>
+                    <span>Collect user signals</span>
+                </li>
+                <li class="flex items-center gap-4">
+                    <div class="w-8 h-8 rounded-full border-2 border-ink flex items-center justify-center bg-green-200">B</div>
+                    <span>Process behavioral patterns</span>
+                </li>
+                <li class="flex items-center gap-4">
+                    <div class="w-8 h-8 rounded-full border-2 border-ink flex items-center justify-center bg-red-200">C</div>
+                    <span>Deploy improvements</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Right Column: Visual Cycle -->
+        <div class="col-span-8 relative flex items-center justify-center">
+            
+            <!-- Central Hub -->
+            <div class="absolute z-20 w-40 h-40 bg-ink rounded-full flex flex-col items-center justify-center text-white shadow-xl">
+                <i data-lucide="cpu" class="w-10 h-10 mb-2"></i>
+                <span class="text-xl font-bold">Core Engine</span>
+            </div>
+
+            <!-- Orbit Path (Dashed) -->
+            <div class="absolute w-[500px] h-[500px] rounded-full border-[3px] border-dashed border-gray-300 animate-[spin_60s_linear_infinite]"></div>
+
+            <!-- Node 1: Top -->
+            <div class="absolute top-10 left-1/2 -translate-x-1/2 w-48 bg-white border-2 border-ink p-4 text-center rounded-xl shadow-sketch z-10">
+                <div class="font-bold text-xl mb-1 text-blue-600">Data Input</div>
+                <p class="text-sm">Raw signals from client apps.</p>
+                <!-- Arrow pointing to center -->
+                <div class="absolute -bottom-8 left-1/2 -translate-x-1/2">
+                    <i data-lucide="arrow-down" class="w-8 h-8 text-ink"></i>
+                </div>
+            </div>
+
+            <!-- Node 2: Bottom Right -->
+            <div class="absolute bottom-20 right-10 w-48 bg-white border-2 border-ink p-4 text-center rounded-xl shadow-sketch z-10">
+                <div class="font-bold text-xl mb-1 text-green-600">Optimization</div>
+                <p class="text-sm">Algorithm adjusts weights.</p>
+                <!-- Arrow pointing from center -->
+                <div class="absolute top-1/2 -left-10 -translate-y-1/2 rotate-[-45deg]">
+                    <i data-lucide="arrow-right" class="w-8 h-8 text-ink"></i>
+                </div>
+            </div>
+
+            <!-- Node 3: Bottom Left -->
+            <div class="absolute bottom-20 left-10 w-48 bg-white border-2 border-ink p-4 text-center rounded-xl shadow-sketch z-10">
+                <div class="font-bold text-xl mb-1 text-red-500">Deployment</div>
+                <p class="text-sm">Updates pushed to edge.</p>
+                <!-- Arrow pointing to center -->
+                <div class="absolute top-1/2 -right-10 -translate-y-1/2 rotate-[-45deg]">
+                    <i data-lucide="arrow-up" class="w-8 h-8 text-ink"></i>
+                </div>
+            </div>
+
+            <!-- Circular Arrows (SVG Overlay) -->
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100">
+                <!-- Curved arrow Top to Right -->
+                <path d="M 60 20 Q 85 20 85 50" stroke="#cbd5e1" stroke-width="0.5" fill="none" stroke-dasharray="2 2" />
+                 <!-- Curved arrow Right to Left -->
+                <path d="M 80 80 Q 50 95 20 80" stroke="#cbd5e1" stroke-width="0.5" fill="none" stroke-dasharray="2 2" />
+            </svg>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
