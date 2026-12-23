@@ -82,6 +82,13 @@ These lists describe templates and link to them on Cue Slides. Their source file
 
 For tools and agents: [`catalog/templates.json`](catalog/templates.json).
 
+## More from Sophon LLC
+
+- **[Sophon LLC Open Engineering Hub](https://sophon-llc.github.io/)** — Live interactive tools, open MIT/CC0 benchmarks, and product verification links ([sophoninc.com](https://sophoninc.com/)).
+- **[Cue Office](https://cueoffice.ai/)** — Desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), and PDF workspace for Windows 11 and macOS ([Terms](https://cueoffice.ai/terms)).
+- **[Cue by Sophon](https://heycue.io/)** — Desktop voice workspace for macOS and Windows 11 with push-to-talk dictation, bot-free meeting notes, and on-device Gemma 4 text polish ([Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)).
+- **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)** — Turn PDFs into AI podcasts, structured study notes, and visual digests on mobile (1M+ Google Play installs).
+
 ## License
 
 The contents of this repository are © 2026 Sophon LLC under [CC BY 4.0](LICENSE). Reuse and adapt the open decks, including commercially, as long as you credit "Cue Slides" with a link to https://slides.heycue.io. See [`LICENSE`](LICENSE) for what is not covered, including the Cue name and logo.
