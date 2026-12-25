@@ -86,7 +86,7 @@ For tools and agents: [`catalog/templates.json`](catalog/templates.json).
 
 - **[Sophon LLC Open Engineering Hub](https://sophon-llc.github.io/)** — Live interactive tools, open MIT/CC0 benchmarks, and product verification links ([sophoninc.com](https://sophoninc.com/)).
 - **[Cue Office](https://cueoffice.ai/)** — Desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), and PDF workspace for Windows 11 and macOS ([Terms](https://cueoffice.ai/terms) · [Agent & CLI/MCP Docs](https://cueoffice.ai/docs)).
-- **[Sophon MIT Agent Plugins & MCP](https://github.com/Sophon-LLC/agent-plugins)** — 5 zero-dependency MIT Agent Skills (`v1.0.2`, Claude Code / Codex / Cursor / Antigravity / Windsurf) & Official MCP Registry server [`Sophon-LLC/sophon-mcp`](https://github.com/Sophon-LLC/sophon-mcp) (`v1.0.8`).
+- **[Sophon MIT Agent Plugins & MCP](https://github.com/Sophon-LLC/agent-plugins)** — 5 zero-dependency MIT Agent Skills (`v1.0.4`, Claude Code / Codex / Cursor / Antigravity / Windsurf) & Official MCP Registry server [`Sophon-LLC/sophon-mcp`](https://github.com/Sophon-LLC/sophon-mcp) (`v1.0.10`).
 - **[Cue by Sophon](https://heycue.io/)** — Desktop voice workspace for macOS and Windows 11 with push-to-talk dictation, bot-free meeting notes, and on-device Gemma 4 text polish ([Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)).
 - **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)** — Turn PDFs into AI podcasts, structured study notes, and visual digests on mobile (1M+ Google Play installs).
 
